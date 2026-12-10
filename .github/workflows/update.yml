@@ -25,3 +25,16 @@ jobs:
           git add data
           git diff --cached --quiet || git commit -m "Data through $(date -u +%F)"
           git push
+      # The same monthly files are mirrored to the dataset on Hugging Face.
+      - name: Mirror to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "HF_TOKEN is not set, skipping"; exit 0; fi
+          git clone --quiet --depth 1 "https://MaxOnOffer:${HF_TOKEN}@huggingface.co/datasets/MaxOnOffer/chainalmanac" hf
+          rm -rf hf/data && cp -r data hf/data
+          cd hf
+          git config user.name "MaxOnOffer"
+          git config user.email "MaxOnOffer@users.noreply.huggingface.co"
+          git add data
+          git diff --cached --quiet || { git commit --quiet -m "Data through $(date -u +%F)"; git push --quiet; }

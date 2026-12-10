@@ -63,6 +63,8 @@ btc = funding[funding.asset == "BTC"].pivot(index="measured_utc", columns="venue
 print(btc.describe())
 ```
 
+The same files are on Hugging Face as [MaxOnOffer/chainalmanac](https://huggingface.co/datasets/MaxOnOffer/chainalmanac), where they can be browsed in the dataset viewer.
+
 To refresh a local copy, run `node scripts/update.mjs` (Node 20 or newer, no dependencies). It fetches the last 30 days from the site and merges them into the monthly files.
 
 [When is it cheapest to bridge USDC](https://chainalmanac.com/research/when-is-it-cheapest-to-bridge) is built on the bridge-cost files. The method for every number on the site is at [chainalmanac.com/methodology](https://chainalmanac.com/methodology).
