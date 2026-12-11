@@ -1,6 +1,6 @@
 # Chain Almanac data
 
-Hourly readings behind [chainalmanac.com](https://chainalmanac.com): perpetual funding on Hyperliquid, Binance and Bybit, and the cheapest way to move 1,000 USDC between ten chains. Files are plain CSV, one per month, and a new day is added every night.
+Hourly readings behind [chainalmanac.com](https://chainalmanac.com): perpetual funding on Hyperliquid, Binance and Bybit, and the cheapest way to move 1,000 USDC between ten chains. Files are plain CSV, one per month, and new readings are added several times a day.
 
 The series start on 25 November 2026.
 

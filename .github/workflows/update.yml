@@ -2,7 +2,8 @@ name: Update data
 
 on:
   schedule:
-    - cron: "40 3 * * *"
+    # GitHub skips scheduled runs now and then, so there are four attempts a day; a run with nothing new commits nothing.
+    - cron: "40 3,9,15,21 * * *"
   workflow_dispatch:
 
 permissions:
