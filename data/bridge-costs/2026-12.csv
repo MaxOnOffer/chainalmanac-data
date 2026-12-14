@@ -22618,3 +22618,1803 @@ measured_utc,from_chain,to_chain,amount_usdc,cheapest_bridge,cost_usd,gas_usd,du
 2026-12-13T04:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
 2026-12-13T04:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
 2026-12-13T04:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T05:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5108,0.0108,1080,13
+2026-12-13T05:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5108,0.0108,1080,14
+2026-12-13T05:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5279,0.0121,10,8
+2026-12-13T05:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5544,0.0121,24,13
+2026-12-13T05:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5108,0.0108,1080,9
+2026-12-13T05:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5108,0.0108,1080,7
+2026-12-13T05:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5108,0.0108,1080,14
+2026-12-13T05:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5108,0.0108,1080,12
+2026-12-13T05:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5108,0.0108,1080,6
+2026-12-13T05:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5214,0.0214,1080,13
+2026-12-13T05:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5214,0.0214,1080,13
+2026-12-13T05:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6285,0.024,3,7
+2026-12-13T05:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6211,0.0214,10,12
+2026-12-13T05:05:00.000Z,avalanche,hyperevm,1000,LI.FI Intents,2.1815,0.024,30,8
+2026-12-13T05:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5214,0.0214,1080,6
+2026-12-13T05:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5214,0.0214,1080,11
+2026-12-13T05:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5214,0.0214,1080,12
+2026-12-13T05:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5214,0.0214,1080,6
+2026-12-13T05:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.5044,0.0044,1080,13
+2026-12-13T05:05:00.000Z,base,avalanche,1000,Polymer (standard),2.5044,0.0044,1080,11
+2026-12-13T05:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5183,0.0049,9,7
+2026-12-13T05:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.539,0.0049,23,11
+2026-12-13T05:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.5044,0.0044,1080,8
+2026-12-13T05:05:00.000Z,base,linea,1000,Polymer (standard),2.5044,0.0044,1080,6
+2026-12-13T05:05:00.000Z,base,optimism,1000,Polymer (standard),2.5044,0.0044,1080,11
+2026-12-13T05:05:00.000Z,base,polygon,1000,Polymer (standard),2.5044,0.0044,1080,11
+2026-12-13T05:05:00.000Z,base,solana,1000,Polymer (standard),2.5044,0.0044,1080,6
+2026-12-13T05:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5546,0.0087,7,7
+2026-12-13T05:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9047,0.0087,2,6
+2026-12-13T05:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5546,0.0087,8,7
+2026-12-13T05:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5865,0.0087,23,7
+2026-12-13T05:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5825,0.0087,11,6
+2026-12-13T05:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T05:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5775,0.0087,7,7
+2026-12-13T05:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5815,0.0087,6,6
+2026-12-13T05:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9076,0.0087,32,4
+2026-12-13T05:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5334,0.0334,1080,15
+2026-12-13T05:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5334,0.0334,1080,14
+2026-12-13T05:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5334,0.0334,1080,15
+2026-12-13T05:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.619,0.0373,29,9
+2026-12-13T05:05:00.000Z,ethereum,hyperevm,1000,LI.FI Intents,2.4143,0.0373,41,9
+2026-12-13T05:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5334,0.0334,1080,7
+2026-12-13T05:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5334,0.0334,1080,15
+2026-12-13T05:05:00.000Z,ethereum,polygon,1000,polygon,1.7153,0.0231,1165,15
+2026-12-13T05:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5334,0.0334,1080,6
+2026-12-13T05:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T05:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5031,0.0031,1080,8
+2026-12-13T05:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T05:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5223,0.0035,7,6
+2026-12-13T05:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6028,0.0031,10,8
+2026-12-13T05:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5031,0.0031,1080,7
+2026-12-13T05:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T05:05:00.000Z,hyperevm,polygon,1000,Across,2.2745,0.002,1,9
+2026-12-13T05:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5031,0.0031,1080,5
+2026-12-13T05:05:00.000Z,linea,arbitrum,1000,Across,3.0033,0.0183,1,5
+2026-12-13T05:05:00.000Z,linea,avalanche,1000,Relay,3.539,0.0183,1,4
+2026-12-13T05:05:00.000Z,linea,base,1000,Across,3.0008,0.0183,1,5
+2026-12-13T05:05:00.000Z,linea,bsc,1000,Across,3.0008,0.0183,0,4
+2026-12-13T05:05:00.000Z,linea,ethereum,1000,Across,3.0309,0.0183,7,5
+2026-12-13T05:05:00.000Z,linea,hyperevm,1000,Across,2.9997,0.0183,0,5
+2026-12-13T05:05:00.000Z,linea,optimism,1000,Across,2.9982,0.0183,1,4
+2026-12-13T05:05:00.000Z,linea,polygon,1000,Across,3.0035,0.0183,1,5
+2026-12-13T05:05:00.000Z,linea,solana,1000,layerswap,3.589,0.0289,1040,3
+2026-12-13T05:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T05:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T05:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T05:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,6
+2026-12-13T05:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,12
+2026-12-13T05:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T05:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T05:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T05:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T05:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T05:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T05:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T05:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5692,0.0078,18,6
+2026-12-13T05:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5957,0.0078,26,11
+2026-12-13T05:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T05:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T05:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T05:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T05:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T05:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T05:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T05:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9073,0.0078,23,4
+2026-12-13T05:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T05:05:00.000Z,solana,hyperevm,1000,Relay,2.7554,0.0078,2,4
+2026-12-13T05:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T05:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T05:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T06:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T06:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T06:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5203,0.0113,10,8
+2026-12-13T06:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5435,0.0113,24,13
+2026-12-13T06:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5102,0.0102,1080,9
+2026-12-13T06:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5102,0.0102,1080,7
+2026-12-13T06:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T06:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T06:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5102,0.0102,1080,6
+2026-12-13T06:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5157,0.0157,1080,13
+2026-12-13T06:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5157,0.0157,1080,13
+2026-12-13T06:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6249,0.0175,3,7
+2026-12-13T06:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6154,0.0157,10,12
+2026-12-13T06:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5157,0.0157,1080,8
+2026-12-13T06:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5157,0.0157,1080,6
+2026-12-13T06:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5157,0.0157,1080,12
+2026-12-13T06:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5157,0.0157,1080,12
+2026-12-13T06:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5157,0.0157,1080,6
+2026-12-13T06:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T06:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T06:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5038,0.0034,9,7
+2026-12-13T06:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5433,0.0034,23,11
+2026-12-13T06:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.1362,0.0034,11,8
+2026-12-13T06:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T06:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T06:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T06:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T06:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5277,0.0087,7,7
+2026-12-13T06:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9067,0.0087,2,6
+2026-12-13T06:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5277,0.0087,8,7
+2026-12-13T06:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5666,0.0087,23,7
+2026-12-13T06:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.2914,0.0087,11,6
+2026-12-13T06:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T06:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5596,0.0087,7,6
+2026-12-13T06:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5626,0.0087,6,6
+2026-12-13T06:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9196,0.0087,34,4
+2026-12-13T06:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5334,0.0334,1080,16
+2026-12-13T06:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5334,0.0334,1080,14
+2026-12-13T06:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5334,0.0334,1080,15
+2026-12-13T06:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.5812,0.0373,29,9
+2026-12-13T06:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5334,0.0334,1080,9
+2026-12-13T06:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5334,0.0334,1080,7
+2026-12-13T06:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5334,0.0334,1080,14
+2026-12-13T06:05:00.000Z,ethereum,polygon,1000,Squid,2.4698,0.0648,990,15
+2026-12-13T06:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5334,0.0334,1080,6
+2026-12-13T06:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T06:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,8
+2026-12-13T06:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T06:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5937,0.0024,7,6
+2026-12-13T06:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5975,0.0024,23,8
+2026-12-13T06:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T06:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T06:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T06:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5021,0.0021,1080,5
+2026-12-13T06:05:00.000Z,linea,arbitrum,1000,Across,3.165,0.18,1,5
+2026-12-13T06:05:00.000Z,linea,avalanche,1000,Relay,3.7002,0.18,1,4
+2026-12-13T06:05:00.000Z,linea,base,1000,Across,3.1622,0.18,1,5
+2026-12-13T06:05:00.000Z,linea,bsc,1000,Across,3.1625,0.18,0,4
+2026-12-13T06:05:00.000Z,linea,ethereum,1000,Across,3.1726,0.18,7,5
+2026-12-13T06:05:00.000Z,linea,hyperevm,1000,Across,3.161,0.18,0,5
+2026-12-13T06:05:00.000Z,linea,optimism,1000,Across,3.1599,0.18,1,4
+2026-12-13T06:05:00.000Z,linea,polygon,1000,Across,3.1652,0.18,1,5
+2026-12-13T06:05:00.000Z,linea,solana,1000,layerswap,3.8404,0.2834,1045,3
+2026-12-13T06:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T06:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T06:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T06:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,7
+2026-12-13T06:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,12
+2026-12-13T06:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T06:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T06:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T06:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T06:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T06:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T06:05:00.000Z,polygon,base,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T06:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5638,0.0079,18,6
+2026-12-13T06:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5804,0.0079,26,10
+2026-12-13T06:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.507,0.007,1080,8
+2026-12-13T06:05:00.000Z,polygon,linea,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T06:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T06:05:00.000Z,polygon,solana,1000,Polymer (standard),2.507,0.007,1080,5
+2026-12-13T06:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T06:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T06:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T06:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9069,0.0078,23,4
+2026-12-13T06:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T06:05:00.000Z,solana,hyperevm,1000,Relay,2.7543,0.0078,2,4
+2026-12-13T06:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T06:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T06:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T07:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T07:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T07:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5203,0.0113,10,8
+2026-12-13T07:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5449,0.0113,24,13
+2026-12-13T07:05:00.000Z,arbitrum,hyperevm,1000,LI.FI Intents,2.012,0.0113,10,9
+2026-12-13T07:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5102,0.0102,1080,7
+2026-12-13T07:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T07:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T07:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5102,0.0102,1080,6
+2026-12-13T07:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5178,0.0178,1080,13
+2026-12-13T07:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5178,0.0178,1080,12
+2026-12-13T07:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6239,0.0199,3,6
+2026-12-13T07:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6175,0.0178,10,12
+2026-12-13T07:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5178,0.0178,1080,8
+2026-12-13T07:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5178,0.0178,1080,6
+2026-12-13T07:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5178,0.0178,1080,13
+2026-12-13T07:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5178,0.0178,1080,11
+2026-12-13T07:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5178,0.0178,1080,6
+2026-12-13T07:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T07:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T07:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5033,0.0034,9,7
+2026-12-13T07:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5465,0.0034,23,11
+2026-12-13T07:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.3039,0.0034,11,8
+2026-12-13T07:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T07:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T07:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T07:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T07:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5546,0.0087,7,7
+2026-12-13T07:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9047,0.0087,2,5
+2026-12-13T07:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5456,0.0087,8,7
+2026-12-13T07:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5825,0.0087,23,7
+2026-12-13T07:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5865,0.0087,11,6
+2026-12-13T07:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T07:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5865,0.0087,7,7
+2026-12-13T07:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5905,0.0087,6,6
+2026-12-13T07:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9196,0.0087,34,4
+2026-12-13T07:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5348,0.0348,1080,16
+2026-12-13T07:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5348,0.0348,1080,14
+2026-12-13T07:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5348,0.0348,1080,15
+2026-12-13T07:05:00.000Z,ethereum,bsc,1000,Squid,2.5302,0.0676,264,9
+2026-12-13T07:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5348,0.0348,1080,9
+2026-12-13T07:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5348,0.0348,1080,7
+2026-12-13T07:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5348,0.0348,1080,14
+2026-12-13T07:05:00.000Z,ethereum,polygon,1000,Squid,2.4726,0.0676,990,15
+2026-12-13T07:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5348,0.0348,1080,6
+2026-12-13T07:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5032,0.0032,1080,9
+2026-12-13T07:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5032,0.0032,1080,8
+2026-12-13T07:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5032,0.0032,1080,9
+2026-12-13T07:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5678,0.0035,7,6
+2026-12-13T07:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5986,0.0035,23,8
+2026-12-13T07:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5032,0.0032,1080,7
+2026-12-13T07:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5032,0.0032,1080,9
+2026-12-13T07:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5032,0.0032,1080,9
+2026-12-13T07:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5032,0.0032,1080,5
+2026-12-13T07:05:00.000Z,linea,arbitrum,1000,Across,3.1393,0.1543,1,5
+2026-12-13T07:05:00.000Z,linea,avalanche,1000,Relay,3.6747,0.1543,1,4
+2026-12-13T07:05:00.000Z,linea,base,1000,Across,3.1365,0.1543,1,5
+2026-12-13T07:05:00.000Z,linea,bsc,1000,Across,3.1368,0.1543,0,4
+2026-12-13T07:05:00.000Z,linea,ethereum,1000,Across,3.148,0.1543,7,5
+2026-12-13T07:05:00.000Z,linea,hyperevm,1000,Across,3.1358,0.1543,0,5
+2026-12-13T07:05:00.000Z,linea,optimism,1000,Across,3.1342,0.1543,1,5
+2026-12-13T07:05:00.000Z,linea,polygon,1000,Across,3.1395,0.1543,1,4
+2026-12-13T07:05:00.000Z,linea,solana,1000,layerswap,3.7998,0.2429,1045,3
+2026-12-13T07:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T07:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T07:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T07:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5631,0.0001,6,6
+2026-12-13T07:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,12
+2026-12-13T07:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T07:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T07:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T07:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T07:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T07:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.507,0.007,1080,10
+2026-12-13T07:05:00.000Z,polygon,base,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T07:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.567,0.0079,18,6
+2026-12-13T07:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5847,0.0079,26,11
+2026-12-13T07:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.507,0.007,1080,8
+2026-12-13T07:05:00.000Z,polygon,linea,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T07:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T07:05:00.000Z,polygon,solana,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T07:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T07:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T07:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T07:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9087,0.0078,23,4
+2026-12-13T07:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T07:05:00.000Z,solana,hyperevm,1000,Relay,2.7543,0.0078,2,4
+2026-12-13T07:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T07:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T07:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T08:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T08:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T08:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5204,0.0114,10,8
+2026-12-13T08:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.545,0.0114,24,13
+2026-12-13T08:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5102,0.0102,1080,9
+2026-12-13T08:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5102,0.0102,1080,7
+2026-12-13T08:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T08:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T08:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5102,0.0102,1080,6
+2026-12-13T08:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5169,0.0169,1080,12
+2026-12-13T08:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T08:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6238,0.0189,3,7
+2026-12-13T08:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6166,0.0169,10,12
+2026-12-13T08:05:00.000Z,avalanche,hyperevm,1000,LI.FI Intents,2.0969,0.0189,30,8
+2026-12-13T08:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5169,0.0169,1080,6
+2026-12-13T08:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T08:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5169,0.0169,1080,12
+2026-12-13T08:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5169,0.0169,1080,6
+2026-12-13T08:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T08:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T08:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5033,0.0034,9,7
+2026-12-13T08:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5465,0.0034,23,11
+2026-12-13T08:05:00.000Z,base,hyperevm,1000,LI.FI Intents,1.9631,0.0034,11,8
+2026-12-13T08:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T08:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T08:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T08:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T08:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5546,0.0087,7,7
+2026-12-13T08:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9047,0.0087,2,6
+2026-12-13T08:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5456,0.0087,8,7
+2026-12-13T08:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5825,0.0087,23,7
+2026-12-13T08:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5885,0.0087,11,6
+2026-12-13T08:05:00.000Z,bsc,linea,1000,Across,2.6296,0.0049,1,4
+2026-12-13T08:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5885,0.0087,7,7
+2026-12-13T08:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5915,0.0087,6,6
+2026-12-13T08:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9196,0.0087,34,4
+2026-12-13T08:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5338,0.0338,1080,15
+2026-12-13T08:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5338,0.0338,1080,14
+2026-12-13T08:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5338,0.0338,1080,15
+2026-12-13T08:05:00.000Z,ethereum,bsc,1000,Squid,2.5212,0.0656,264,9
+2026-12-13T08:05:00.000Z,ethereum,hyperevm,1000,LI.FI Intents,2.4027,0.0378,41,9
+2026-12-13T08:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5338,0.0338,1080,7
+2026-12-13T08:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5338,0.0338,1080,14
+2026-12-13T08:05:00.000Z,ethereum,polygon,1000,Squid,2.4706,0.0656,990,15
+2026-12-13T08:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5338,0.0338,1080,6
+2026-12-13T08:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5023,0.0023,1080,9
+2026-12-13T08:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5023,0.0023,1080,8
+2026-12-13T08:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5023,0.0023,1080,9
+2026-12-13T08:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5961,0.0026,7,6
+2026-12-13T08:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5977,0.0026,23,8
+2026-12-13T08:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5023,0.0023,1080,7
+2026-12-13T08:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5023,0.0023,1080,9
+2026-12-13T08:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5023,0.0023,1080,9
+2026-12-13T08:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5023,0.0023,1080,5
+2026-12-13T08:05:00.000Z,linea,arbitrum,1000,Across,3.0021,0.0171,1,5
+2026-12-13T08:05:00.000Z,linea,avalanche,1000,Relay,3.5373,0.0171,1,4
+2026-12-13T08:05:00.000Z,linea,base,1000,Across,2.9993,0.0171,1,5
+2026-12-13T08:05:00.000Z,linea,bsc,1000,Across,2.9996,0.0171,0,4
+2026-12-13T08:05:00.000Z,linea,ethereum,1000,Across,2.9156,0.0622,9,5
+2026-12-13T08:05:00.000Z,linea,hyperevm,1000,Across,2.9993,0.0171,0,5
+2026-12-13T08:05:00.000Z,linea,optimism,1000,Across,2.997,0.0171,1,5
+2026-12-13T08:05:00.000Z,linea,polygon,1000,Across,3.0023,0.0171,1,5
+2026-12-13T08:05:00.000Z,linea,solana,1000,layerswap,3.5803,0.0269,1057,3
+2026-12-13T08:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T08:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T08:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T08:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,6
+2026-12-13T08:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T08:05:00.000Z,optimism,hyperevm,1000,LI.FI Intents,2.2709,0.0001,30,8
+2026-12-13T08:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T08:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T08:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T08:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T08:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T08:05:00.000Z,polygon,base,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T08:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.563,0.0078,18,6
+2026-12-13T08:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5783,0.0078,26,11
+2026-12-13T08:05:00.000Z,polygon,hyperevm,1000,LI.FI Intents,2.381,0.0078,30,8
+2026-12-13T08:05:00.000Z,polygon,linea,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T08:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T08:05:00.000Z,polygon,solana,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T08:05:00.000Z,solana,arbitrum,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T08:05:00.000Z,solana,avalanche,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T08:05:00.000Z,solana,base,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T08:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9088,0.0079,23,4
+2026-12-13T08:05:00.000Z,solana,ethereum,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T08:05:00.000Z,solana,hyperevm,1000,Relay,2.7579,0.0079,2,4
+2026-12-13T08:05:00.000Z,solana,linea,1000,Glacis,2.6076,0.0079,20,4
+2026-12-13T08:05:00.000Z,solana,optimism,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T08:05:00.000Z,solana,polygon,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T09:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,10
+2026-12-13T09:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,15
+2026-12-13T09:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5137,0.0113,10,7
+2026-12-13T09:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.545,0.0113,24,13
+2026-12-13T09:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T09:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T09:05:00.000Z,arbitrum,optimism,1000,LI.FI Intents,2.3937,0.0113,9,11
+2026-12-13T09:05:00.000Z,arbitrum,polygon,1000,LI.FI Intents,1.9363,0.0113,9,10
+2026-12-13T09:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T09:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5164,0.0164,1080,12
+2026-12-13T09:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5164,0.0164,1080,13
+2026-12-13T09:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6223,0.0183,3,7
+2026-12-13T09:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6161,0.0164,10,12
+2026-12-13T09:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5164,0.0164,1080,8
+2026-12-13T09:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5164,0.0164,1080,6
+2026-12-13T09:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5164,0.0164,1080,13
+2026-12-13T09:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5164,0.0164,1080,12
+2026-12-13T09:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5164,0.0164,1080,6
+2026-12-13T09:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T09:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T09:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5111,0.0034,9,7
+2026-12-13T09:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5465,0.0034,23,11
+2026-12-13T09:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T09:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T09:05:00.000Z,base,optimism,1000,LI.FI Intents,2.0801,0.0034,10,12
+2026-12-13T09:05:00.000Z,base,polygon,1000,LI.FI Intents,1.9251,0.0034,10,11
+2026-12-13T09:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T09:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5545,0.0086,7,7
+2026-12-13T09:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9066,0.0086,2,6
+2026-12-13T09:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5206,0.0086,8,7
+2026-12-13T09:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5335,0.0086,23,6
+2026-12-13T09:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5874,0.0086,11,6
+2026-12-13T09:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T09:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5864,0.0086,7,7
+2026-12-13T09:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5904,0.0086,6,4
+2026-12-13T09:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9195,0.0086,34,4
+2026-12-13T09:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5301,0.0301,1080,15
+2026-12-13T09:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5301,0.0301,1080,14
+2026-12-13T09:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5301,0.0301,1080,15
+2026-12-13T09:05:00.000Z,ethereum,bsc,1000,Squid,2.5189,0.0584,263,9
+2026-12-13T09:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5301,0.0301,1080,9
+2026-12-13T09:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5301,0.0301,1080,7
+2026-12-13T09:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5301,0.0301,1080,14
+2026-12-13T09:05:00.000Z,ethereum,polygon,1000,LI.FI Intents,2.3544,0.0336,24,15
+2026-12-13T09:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5301,0.0301,1080,6
+2026-12-13T09:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5038,0.0038,1080,9
+2026-12-13T09:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5038,0.0038,1080,8
+2026-12-13T09:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5038,0.0038,1080,9
+2026-12-13T09:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.6023,0.0042,7,6
+2026-12-13T09:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6035,0.0038,10,8
+2026-12-13T09:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5038,0.0038,1080,7
+2026-12-13T09:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5038,0.0038,1080,9
+2026-12-13T09:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5038,0.0038,1080,9
+2026-12-13T09:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5038,0.0038,1080,5
+2026-12-13T09:05:00.000Z,linea,arbitrum,1000,Across,3.0024,0.0174,1,5
+2026-12-13T09:05:00.000Z,linea,avalanche,1000,Relay,3.5377,0.0174,1,4
+2026-12-13T09:05:00.000Z,linea,base,1000,Across,2.9996,0.0174,1,5
+2026-12-13T09:05:00.000Z,linea,bsc,1000,Across,2.9999,0.0174,0,4
+2026-12-13T09:05:00.000Z,linea,ethereum,1000,Across,3.0089,0.0174,7,5
+2026-12-13T09:05:00.000Z,linea,hyperevm,1000,Across,2.999,0.0174,0,5
+2026-12-13T09:05:00.000Z,linea,optimism,1000,Across,2.9973,0.0174,1,4
+2026-12-13T09:05:00.000Z,linea,polygon,1000,Across,3.0026,0.0174,1,5
+2026-12-13T09:05:00.000Z,linea,solana,1000,layerswap,3.3562,0.0274,25,3
+2026-12-13T09:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T09:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T09:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T09:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,6
+2026-12-13T09:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,12
+2026-12-13T09:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T09:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T09:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T09:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T09:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T09:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.507,0.007,1080,10
+2026-12-13T09:05:00.000Z,polygon,base,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T09:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5718,0.0078,18,6
+2026-12-13T09:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5868,0.0078,26,11
+2026-12-13T09:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.507,0.007,1080,8
+2026-12-13T09:05:00.000Z,polygon,linea,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T09:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T09:05:00.000Z,polygon,solana,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T09:05:00.000Z,solana,arbitrum,1000,layerswap,2.5517,0.0079,4,6
+2026-12-13T09:05:00.000Z,solana,avalanche,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T09:05:00.000Z,solana,base,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T09:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9188,0.0079,25,4
+2026-12-13T09:05:00.000Z,solana,ethereum,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T09:05:00.000Z,solana,hyperevm,1000,Relay,2.7567,0.0079,2,4
+2026-12-13T09:05:00.000Z,solana,linea,1000,Glacis,2.6076,0.0079,20,4
+2026-12-13T09:05:00.000Z,solana,optimism,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T09:05:00.000Z,solana,polygon,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T10:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T10:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,15
+2026-12-13T10:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5137,0.0113,10,8
+2026-12-13T10:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5538,0.0113,24,13
+2026-12-13T10:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T10:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T10:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T10:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T10:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T10:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5164,0.0164,1080,13
+2026-12-13T10:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5164,0.0164,1080,13
+2026-12-13T10:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6223,0.0183,3,7
+2026-12-13T10:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6161,0.0164,10,12
+2026-12-13T10:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5164,0.0164,1080,8
+2026-12-13T10:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5164,0.0164,1080,6
+2026-12-13T10:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5164,0.0164,1080,12
+2026-12-13T10:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5164,0.0164,1080,12
+2026-12-13T10:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5164,0.0164,1080,6
+2026-12-13T10:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T10:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T10:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5111,0.0034,9,7
+2026-12-13T10:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.53,0.0034,23,11
+2026-12-13T10:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T10:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T10:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T10:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T10:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T10:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5545,0.0086,7,7
+2026-12-13T10:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9036,0.0086,2,6
+2026-12-13T10:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5206,0.0086,8,7
+2026-12-13T10:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5385,0.0086,23,7
+2026-12-13T10:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.4805,0.0086,11,6
+2026-12-13T10:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T10:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5884,0.0086,7,5
+2026-12-13T10:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5924,0.0086,6,6
+2026-12-13T10:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9195,0.0086,34,4
+2026-12-13T10:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5319,0.0319,1080,15
+2026-12-13T10:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5319,0.0319,1080,14
+2026-12-13T10:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5319,0.0319,1080,15
+2026-12-13T10:05:00.000Z,ethereum,bsc,1000,Squid,2.524,0.062,263,9
+2026-12-13T10:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5319,0.0319,1080,9
+2026-12-13T10:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5319,0.0319,1080,7
+2026-12-13T10:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5319,0.0319,1080,14
+2026-12-13T10:05:00.000Z,ethereum,polygon,1000,Squid,2.4674,0.062,990,15
+2026-12-13T10:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5319,0.0319,1080,6
+2026-12-13T10:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T10:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,8
+2026-12-13T10:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T10:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.6009,0.0023,7,6
+2026-12-13T10:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6018,0.0021,10,8
+2026-12-13T10:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T10:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T10:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T10:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5021,0.0021,1080,5
+2026-12-13T10:05:00.000Z,linea,arbitrum,1000,Across,3.0403,0.0553,1,5
+2026-12-13T10:05:00.000Z,linea,avalanche,1000,Relay,3.5755,0.0553,1,4
+2026-12-13T10:05:00.000Z,linea,base,1000,Across,3.0375,0.0553,1,5
+2026-12-13T10:05:00.000Z,linea,bsc,1000,Across,3.0378,0.0553,0,4
+2026-12-13T10:05:00.000Z,linea,ethereum,1000,Across,3.0477,0.0553,7,5
+2026-12-13T10:05:00.000Z,linea,hyperevm,1000,Across,3.0363,0.0553,0,5
+2026-12-13T10:05:00.000Z,linea,optimism,1000,Across,3.0352,0.0553,1,5
+2026-12-13T10:05:00.000Z,linea,polygon,1000,Across,3.0405,0.0553,1,5
+2026-12-13T10:05:00.000Z,linea,solana,1000,layerswap,3.4159,0.0871,25,3
+2026-12-13T10:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T10:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T10:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T10:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5975,0.0001,6,6
+2026-12-13T10:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,12
+2026-12-13T10:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T10:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T10:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T10:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T10:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T10:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.507,0.007,1080,10
+2026-12-13T10:05:00.000Z,polygon,base,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T10:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5458,0.0078,18,6
+2026-12-13T10:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5636,0.0078,25,11
+2026-12-13T10:05:00.000Z,polygon,hyperevm,1000,LI.FI Intents,2.0255,0.0078,30,8
+2026-12-13T10:05:00.000Z,polygon,linea,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T10:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T10:05:00.000Z,polygon,solana,1000,Polymer (standard),2.507,0.007,1080,5
+2026-12-13T10:05:00.000Z,solana,arbitrum,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T10:05:00.000Z,solana,avalanche,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T10:05:00.000Z,solana,base,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T10:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9082,0.0079,23,4
+2026-12-13T10:05:00.000Z,solana,ethereum,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T10:05:00.000Z,solana,hyperevm,1000,Relay,2.7543,0.0079,2,4
+2026-12-13T10:05:00.000Z,solana,linea,1000,Glacis,2.6076,0.0079,20,4
+2026-12-13T10:05:00.000Z,solana,optimism,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T10:05:00.000Z,solana,polygon,1000,Glacis,2.6076,0.0079,20,6
+2026-12-13T11:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T11:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T11:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5137,0.0113,10,7
+2026-12-13T11:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.552,0.0113,24,13
+2026-12-13T11:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T11:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T11:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T11:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T11:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,5
+2026-12-13T11:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5166,0.0166,1080,13
+2026-12-13T11:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5166,0.0166,1080,13
+2026-12-13T11:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6234,0.0185,3,7
+2026-12-13T11:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6163,0.0166,10,11
+2026-12-13T11:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5166,0.0166,1080,8
+2026-12-13T11:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5166,0.0166,1080,6
+2026-12-13T11:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5166,0.0166,1080,11
+2026-12-13T11:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5166,0.0166,1080,11
+2026-12-13T11:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5166,0.0166,1080,5
+2026-12-13T11:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T11:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T11:05:00.000Z,base,bsc,1000,LI.FI Intents,2.511,0.0034,9,6
+2026-12-13T11:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5348,0.0034,23,11
+2026-12-13T11:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T11:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T11:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T11:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T11:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T11:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5545,0.0086,7,7
+2026-12-13T11:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9056,0.0086,2,6
+2026-12-13T11:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5206,0.0086,8,6
+2026-12-13T11:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5415,0.0086,23,6
+2026-12-13T11:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5794,0.0086,11,5
+2026-12-13T11:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T11:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5804,0.0086,7,5
+2026-12-13T11:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5834,0.0086,6,4
+2026-12-13T11:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9195,0.0086,34,4
+2026-12-13T11:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5388,0.0388,1080,15
+2026-12-13T11:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5388,0.0388,1080,14
+2026-12-13T11:05:00.000Z,ethereum,base,1000,Squid,2.5348,0.0753,206,13
+2026-12-13T11:05:00.000Z,ethereum,bsc,1000,Squid,2.5406,0.0753,263,9
+2026-12-13T11:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5388,0.0388,1080,9
+2026-12-13T11:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5388,0.0388,1080,6
+2026-12-13T11:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5388,0.0388,1080,13
+2026-12-13T11:05:00.000Z,ethereum,polygon,1000,Squid,2.4807,0.0753,990,12
+2026-12-13T11:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5388,0.0388,1080,6
+2026-12-13T11:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T11:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5025,0.0025,1080,8
+2026-12-13T11:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T11:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5972,0.0028,7,6
+2026-12-13T11:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.6021,0.0028,23,8
+2026-12-13T11:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5025,0.0025,1080,7
+2026-12-13T11:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T11:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T11:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5025,0.0025,1080,5
+2026-12-13T11:05:00.000Z,linea,arbitrum,1000,Across,3.1447,0.1597,1,5
+2026-12-13T11:05:00.000Z,linea,avalanche,1000,Relay,3.6801,0.1597,1,4
+2026-12-13T11:05:00.000Z,linea,base,1000,Across,3.1419,0.1597,1,5
+2026-12-13T11:05:00.000Z,linea,bsc,1000,Across,3.1422,0.1597,0,4
+2026-12-13T11:05:00.000Z,linea,ethereum,1000,Across,3.1557,0.1597,7,5
+2026-12-13T11:05:00.000Z,linea,hyperevm,1000,Across,3.1407,0.1597,0,5
+2026-12-13T11:05:00.000Z,linea,optimism,1000,Across,3.1396,0.1597,1,5
+2026-12-13T11:05:00.000Z,linea,polygon,1000,Across,3.1449,0.1597,1,4
+2026-12-13T11:05:00.000Z,linea,solana,1000,layerswap,3.58,0.2514,25,3
+2026-12-13T11:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T11:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T11:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T11:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5975,0.0001,6,6
+2026-12-13T11:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T11:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T11:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T11:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T11:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T11:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T11:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.507,0.007,1080,10
+2026-12-13T11:05:00.000Z,polygon,base,1000,Polymer (standard),2.507,0.007,1080,12
+2026-12-13T11:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5519,0.0078,18,6
+2026-12-13T11:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5765,0.0078,25,10
+2026-12-13T11:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.507,0.007,1080,8
+2026-12-13T11:05:00.000Z,polygon,linea,1000,Polymer (standard),2.507,0.007,1080,6
+2026-12-13T11:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.507,0.007,1080,11
+2026-12-13T11:05:00.000Z,polygon,solana,1000,Polymer (standard),2.507,0.007,1080,5
+2026-12-13T11:05:00.000Z,solana,arbitrum,1000,Relay,2.754,0.0078,1,4
+2026-12-13T11:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T11:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T11:05:00.000Z,solana,bsc,1000,Mayan,2.9288,0.0078,3,3
+2026-12-13T11:05:00.000Z,solana,ethereum,1000,Relay,2.6235,0.0078,4,5
+2026-12-13T11:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-13T11:05:00.000Z,solana,linea,1000,Relay,2.8592,0.0078,1,3
+2026-12-13T11:05:00.000Z,solana,optimism,1000,layerswap,2.7439,0.0078,8,5
+2026-12-13T11:05:00.000Z,solana,polygon,1000,layerswap,2.7495,0.0078,8,5
+2026-12-13T12:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.51,0.01,1080,12
+2026-12-13T12:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.51,0.01,1080,13
+2026-12-13T12:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5136,0.0112,10,7
+2026-12-13T12:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6153,0.0156,1073,12
+2026-12-13T12:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.51,0.01,1080,8
+2026-12-13T12:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.51,0.01,1080,6
+2026-12-13T12:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.51,0.01,1080,12
+2026-12-13T12:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.51,0.01,1080,12
+2026-12-13T12:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.51,0.01,1080,5
+2026-12-13T12:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5161,0.0161,1080,13
+2026-12-13T12:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5161,0.0161,1080,12
+2026-12-13T12:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6222,0.018,3,7
+2026-12-13T12:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6158,0.0161,10,12
+2026-12-13T12:05:00.000Z,avalanche,hyperevm,1000,LI.FI Intents,2.1082,0.018,30,8
+2026-12-13T12:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5161,0.0161,1080,6
+2026-12-13T12:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5161,0.0161,1080,12
+2026-12-13T12:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5161,0.0161,1080,12
+2026-12-13T12:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5161,0.0161,1080,6
+2026-12-13T12:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T12:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T12:05:00.000Z,base,bsc,1000,LI.FI Intents,2.511,0.0034,9,6
+2026-12-13T12:05:00.000Z,base,ethereum,1000,Glacis,2.6044,0.0047,1164,10
+2026-12-13T12:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,7
+2026-12-13T12:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T12:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T12:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T12:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T12:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5548,0.0089,7,7
+2026-12-13T12:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9049,0.0089,2,6
+2026-12-13T12:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5209,0.0089,8,7
+2026-12-13T12:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.6326,0.0089,23,7
+2026-12-13T12:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.4584,0.0089,11,5
+2026-12-13T12:05:00.000Z,bsc,linea,1000,Across,2.6296,0.0051,1,4
+2026-12-13T12:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5638,0.0089,7,7
+2026-12-13T12:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5678,0.0089,6,6
+2026-12-13T12:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9079,0.0089,32,4
+2026-12-13T12:05:00.000Z,ethereum,arbitrum,1000,Across,2.9979,0.3928,1,15
+2026-12-13T12:05:00.000Z,ethereum,avalanche,1000,Relay,3.0156,0.3928,1,13
+2026-12-13T12:05:00.000Z,ethereum,base,1000,Across,2.9951,0.3928,1,14
+2026-12-13T12:05:00.000Z,ethereum,bsc,1000,Across,2.9953,0.3928,2,8
+2026-12-13T12:05:00.000Z,ethereum,hyperevm,1000,Across,2.994,0.3928,2,8
+2026-12-13T12:05:00.000Z,ethereum,linea,1000,Across,3.0068,0.3928,1,6
+2026-12-13T12:05:00.000Z,ethereum,optimism,1000,Across,2.9928,0.3928,1,13
+2026-12-13T12:05:00.000Z,ethereum,polygon,1000,polygon,2.6175,0.4273,1163,14
+2026-12-13T12:05:00.000Z,ethereum,solana,1000,Polymer (standard),3.1183,0.6183,1080,5
+2026-12-13T12:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5027,0.0027,1080,9
+2026-12-13T12:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5027,0.0027,1080,8
+2026-12-13T12:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5027,0.0027,1080,9
+2026-12-13T12:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5988,0.003,7,6
+2026-12-13T12:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6024,0.0027,10,8
+2026-12-13T12:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5027,0.0027,1080,7
+2026-12-13T12:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5027,0.0027,1080,9
+2026-12-13T12:05:00.000Z,hyperevm,polygon,1000,Across,2.0488,0.0017,1,9
+2026-12-13T12:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5027,0.0027,1080,5
+2026-12-13T12:05:00.000Z,linea,arbitrum,1000,Across,2.9988,0.0138,1,5
+2026-12-13T12:05:00.000Z,linea,avalanche,1000,Relay,3.5341,0.0138,1,4
+2026-12-13T12:05:00.000Z,linea,base,1000,Across,2.996,0.0138,1,4
+2026-12-13T12:05:00.000Z,linea,bsc,1000,Across,2.616,0.0731,1,4
+2026-12-13T12:05:00.000Z,linea,ethereum,1000,Across,3.0799,0.0138,7,5
+2026-12-13T12:05:00.000Z,linea,hyperevm,1000,Across,2.9949,0.0138,0,5
+2026-12-13T12:05:00.000Z,linea,optimism,1000,Across,2.9937,0.0138,1,5
+2026-12-13T12:05:00.000Z,linea,polygon,1000,Across,2.999,0.0138,1,5
+2026-12-13T12:05:00.000Z,linea,solana,1000,layerswap,3.3503,0.0217,25,3
+2026-12-13T12:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T12:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,10
+2026-12-13T12:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,10
+2026-12-13T12:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,5
+2026-12-13T12:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,10
+2026-12-13T12:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T12:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T12:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,10
+2026-12-13T12:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T12:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5092,0.0092,1080,11
+2026-12-13T12:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5092,0.0092,1080,9
+2026-12-13T12:05:00.000Z,polygon,base,1000,Polymer (standard),2.5092,0.0092,1080,10
+2026-12-13T12:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.554,0.0103,17,5
+2026-12-13T12:05:00.000Z,polygon,ethereum,1000,Polymer,2.6089,0.0092,10,9
+2026-12-13T12:05:00.000Z,polygon,hyperevm,1000,LI.FI Intents,2.0966,0.0103,30,8
+2026-12-13T12:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5092,0.0092,1080,5
+2026-12-13T12:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5092,0.0092,1080,11
+2026-12-13T12:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5092,0.0092,1080,5
+2026-12-13T12:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T12:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T12:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T12:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9072,0.0078,23,4
+2026-12-13T12:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T12:05:00.000Z,solana,hyperevm,1000,Relay,2.7544,0.0078,2,4
+2026-12-13T12:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T12:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T12:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T13:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T13:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,14
+2026-12-13T13:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5137,0.0113,10,8
+2026-12-13T13:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6154,0.0157,1073,13
+2026-12-13T13:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T13:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T13:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T13:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T13:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T13:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5163,0.0163,1080,13
+2026-12-13T13:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5163,0.0163,1080,13
+2026-12-13T13:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6246,0.0182,3,7
+2026-12-13T13:05:00.000Z,avalanche,ethereum,1000,Polymer,2.616,0.0163,10,11
+2026-12-13T13:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5163,0.0163,1080,8
+2026-12-13T13:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5163,0.0163,1080,6
+2026-12-13T13:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5163,0.0163,1080,12
+2026-12-13T13:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5163,0.0163,1080,11
+2026-12-13T13:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5163,0.0163,1080,5
+2026-12-13T13:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T13:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T13:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5112,0.0034,9,7
+2026-12-13T13:05:00.000Z,base,ethereum,1000,Glacis,2.6044,0.0047,1164,11
+2026-12-13T13:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T13:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T13:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T13:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T13:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T13:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5545,0.0086,7,6
+2026-12-13T13:05:00.000Z,bsc,avalanche,1000,NEAR Intents,2.9211,0.0086,40,5
+2026-12-13T13:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5206,0.0086,8,7
+2026-12-13T13:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.7251,0.0086,23,6
+2026-12-13T13:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5635,0.0086,11,6
+2026-12-13T13:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T13:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5635,0.0086,7,7
+2026-12-13T13:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5665,0.0086,6,5
+2026-12-13T13:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9195,0.0086,34,4
+2026-12-13T13:05:00.000Z,ethereum,arbitrum,1000,Across,2.8597,0.2544,1,15
+2026-12-13T13:05:00.000Z,ethereum,avalanche,1000,Relay,2.8768,0.2544,1,13
+2026-12-13T13:05:00.000Z,ethereum,base,1000,Across,2.8567,0.2544,1,15
+2026-12-13T13:05:00.000Z,ethereum,bsc,1000,Across,2.8569,0.2544,2,8
+2026-12-13T13:05:00.000Z,ethereum,hyperevm,1000,Across,2.8555,0.2544,2,9
+2026-12-13T13:05:00.000Z,ethereum,linea,1000,Across,2.8685,0.2544,1,7
+2026-12-13T13:05:00.000Z,ethereum,optimism,1000,Across,2.8544,0.2544,1,12
+2026-12-13T13:05:00.000Z,ethereum,polygon,1000,Across,2.8596,0.2544,1,14
+2026-12-13T13:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.9005,0.4005,1080,6
+2026-12-13T13:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T13:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T13:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T13:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5971,0.0023,7,6
+2026-12-13T13:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6018,0.0021,10,8
+2026-12-13T13:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T13:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T13:05:00.000Z,hyperevm,polygon,1000,Across,2.356,0.0013,1,9
+2026-12-13T13:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5021,0.0021,1080,5
+2026-12-13T13:05:00.000Z,linea,arbitrum,1000,Across,3.3033,0.3181,1,5
+2026-12-13T13:05:00.000Z,linea,avalanche,1000,Relay,3.8382,0.3181,1,4
+2026-12-13T13:05:00.000Z,linea,base,1000,Across,3.3003,0.3181,1,5
+2026-12-13T13:05:00.000Z,linea,bsc,1000,Across,3.3006,0.3181,0,4
+2026-12-13T13:05:00.000Z,linea,ethereum,1000,Across,3.4959,0.3181,7,5
+2026-12-13T13:05:00.000Z,linea,hyperevm,1000,Across,3.2993,0.3181,0,5
+2026-12-13T13:05:00.000Z,linea,optimism,1000,Across,3.298,0.3181,1,5
+2026-12-13T13:05:00.000Z,linea,polygon,1000,Across,3.3033,0.3181,1,5
+2026-12-13T13:05:00.000Z,linea,solana,1000,Relay,4.0351,0.3181,1,3
+2026-12-13T13:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T13:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T13:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T13:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,6
+2026-12-13T13:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T13:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T13:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T13:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T13:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T13:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T13:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,10
+2026-12-13T13:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T13:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5519,0.0078,17,6
+2026-12-13T13:05:00.000Z,polygon,ethereum,1000,Polymer,2.6066,0.0069,10,11
+2026-12-13T13:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T13:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T13:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T13:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T13:05:00.000Z,solana,arbitrum,1000,layerswap,2.5517,0.0078,4,6
+2026-12-13T13:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T13:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T13:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9187,0.0078,25,4
+2026-12-13T13:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T13:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-13T13:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T13:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T13:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T14:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T14:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,14
+2026-12-13T14:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5137,0.0113,10,8
+2026-12-13T14:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6154,0.0157,1073,13
+2026-12-13T14:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T14:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T14:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T14:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T14:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T14:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5197,0.0197,1080,12
+2026-12-13T14:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5197,0.0197,1080,13
+2026-12-13T14:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.626,0.022,3,6
+2026-12-13T14:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6194,0.0197,10,12
+2026-12-13T14:05:00.000Z,avalanche,hyperevm,1000,LI.FI Intents,2.4948,0.022,30,8
+2026-12-13T14:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5197,0.0197,1080,6
+2026-12-13T14:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5197,0.0197,1080,13
+2026-12-13T14:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5197,0.0197,1080,12
+2026-12-13T14:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5197,0.0197,1080,6
+2026-12-13T14:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T14:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T14:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5113,0.0034,9,7
+2026-12-13T14:05:00.000Z,base,ethereum,1000,Glacis,2.6044,0.0047,1164,11
+2026-12-13T14:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.3363,0.0034,11,8
+2026-12-13T14:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T14:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T14:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T14:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T14:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5545,0.0086,7,7
+2026-12-13T14:05:00.000Z,bsc,avalanche,1000,NEAR Intents,2.9211,0.0086,40,5
+2026-12-13T14:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5206,0.0086,8,7
+2026-12-13T14:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.8148,0.0086,23,7
+2026-12-13T14:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.2573,0.0086,11,6
+2026-12-13T14:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T14:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5315,0.0086,7,6
+2026-12-13T14:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5355,0.0086,6,6
+2026-12-13T14:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9075,0.0086,32,4
+2026-12-13T14:05:00.000Z,ethereum,arbitrum,1000,Across,2.9784,0.373,1,15
+2026-12-13T14:05:00.000Z,ethereum,avalanche,1000,Relay,2.9962,0.373,1,13
+2026-12-13T14:05:00.000Z,ethereum,base,1000,Across,2.9753,0.373,1,15
+2026-12-13T14:05:00.000Z,ethereum,bsc,1000,Across,2.9755,0.373,2,9
+2026-12-13T14:05:00.000Z,ethereum,hyperevm,1000,Across,2.9743,0.373,2,9
+2026-12-13T14:05:00.000Z,ethereum,linea,1000,Across,2.9871,0.373,1,7
+2026-12-13T14:05:00.000Z,ethereum,optimism,1000,Across,2.973,0.373,1,15
+2026-12-13T14:05:00.000Z,ethereum,polygon,1000,Across,2.9782,0.373,1,14
+2026-12-13T14:05:00.000Z,ethereum,solana,1000,Polymer (standard),3.0871,0.5871,1080,6
+2026-12-13T14:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T14:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5031,0.0031,1080,7
+2026-12-13T14:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T14:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5972,0.0035,7,6
+2026-12-13T14:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6028,0.0031,10,8
+2026-12-13T14:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5031,0.0031,1080,7
+2026-12-13T14:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T14:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5031,0.0031,1080,9
+2026-12-13T14:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5031,0.0031,1080,5
+2026-12-13T14:05:00.000Z,linea,arbitrum,1000,Across,3.0076,0.0222,1,5
+2026-12-13T14:05:00.000Z,linea,avalanche,1000,Relay,3.5431,0.0222,1,4
+2026-12-13T14:05:00.000Z,linea,base,1000,Across,3.0045,0.0222,1,5
+2026-12-13T14:05:00.000Z,linea,bsc,1000,Across,3.0047,0.0222,0,4
+2026-12-13T14:05:00.000Z,linea,ethereum,1000,Across,3.2381,0.0222,7,5
+2026-12-13T14:05:00.000Z,linea,hyperevm,1000,Across,3.0034,0.0222,0,5
+2026-12-13T14:05:00.000Z,linea,optimism,1000,Across,3.0021,0.0222,1,5
+2026-12-13T14:05:00.000Z,linea,polygon,1000,Across,3.0074,0.0222,1,5
+2026-12-13T14:05:00.000Z,linea,solana,1000,layerswap,3.5855,0.035,1050,3
+2026-12-13T14:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T14:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,10
+2026-12-13T14:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T14:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5977,0.0001,6,7
+2026-12-13T14:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T14:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T14:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T14:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T14:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T14:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5071,0.0071,1080,11
+2026-12-13T14:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5071,0.0071,1080,10
+2026-12-13T14:05:00.000Z,polygon,base,1000,Polymer (standard),2.5071,0.0071,1080,12
+2026-12-13T14:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5489,0.008,17,6
+2026-12-13T14:05:00.000Z,polygon,ethereum,1000,Polymer,2.6068,0.0071,10,11
+2026-12-13T14:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5071,0.0071,1080,8
+2026-12-13T14:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5071,0.0071,1080,6
+2026-12-13T14:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5071,0.0071,1080,12
+2026-12-13T14:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5071,0.0071,1080,6
+2026-12-13T14:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T14:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T14:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T14:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9187,0.0078,25,4
+2026-12-13T14:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T14:05:00.000Z,solana,hyperevm,1000,Relay,2.7544,0.0078,2,4
+2026-12-13T14:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T14:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T14:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T15:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5102,0.0102,1080,12
+2026-12-13T15:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T15:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5138,0.0114,10,8
+2026-12-13T15:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6156,0.0159,1073,13
+2026-12-13T15:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5102,0.0102,1080,9
+2026-12-13T15:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5102,0.0102,1080,7
+2026-12-13T15:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T15:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5102,0.0102,1080,12
+2026-12-13T15:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5102,0.0102,1080,6
+2026-12-13T15:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5167,0.0167,1080,12
+2026-12-13T15:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5167,0.0167,1080,13
+2026-12-13T15:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6228,0.0187,3,7
+2026-12-13T15:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6164,0.0167,10,12
+2026-12-13T15:05:00.000Z,avalanche,hyperevm,1000,LI.FI Intents,2.2924,0.0187,30,8
+2026-12-13T15:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5167,0.0167,1080,6
+2026-12-13T15:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5167,0.0167,1080,12
+2026-12-13T15:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5167,0.0167,1080,12
+2026-12-13T15:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5167,0.0167,1080,6
+2026-12-13T15:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T15:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,9
+2026-12-13T15:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5113,0.0034,9,7
+2026-12-13T15:05:00.000Z,base,ethereum,1000,Glacis,2.6044,0.0047,1164,10
+2026-12-13T15:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,7
+2026-12-13T15:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T15:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T15:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T15:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T15:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5545,0.0086,7,6
+2026-12-13T15:05:00.000Z,bsc,avalanche,1000,NEAR Intents,2.9211,0.0086,40,4
+2026-12-13T15:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5206,0.0086,8,7
+2026-12-13T15:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.7829,0.0086,23,5
+2026-12-13T15:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.2597,0.0086,11,5
+2026-12-13T15:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T15:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5714,0.0086,7,5
+2026-12-13T15:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5744,0.0086,6,4
+2026-12-13T15:05:00.000Z,bsc,solana,1000,Relay,3.722,0.0049,1,2
+2026-12-13T15:05:00.000Z,ethereum,arbitrum,1000,Across,2.9778,0.3724,1,15
+2026-12-13T15:05:00.000Z,ethereum,avalanche,1000,Relay,2.9948,0.3724,1,13
+2026-12-13T15:05:00.000Z,ethereum,base,1000,Across,2.9747,0.3724,1,15
+2026-12-13T15:05:00.000Z,ethereum,bsc,1000,Across,2.9749,0.3724,2,9
+2026-12-13T15:05:00.000Z,ethereum,hyperevm,1000,Across,2.9734,0.3724,2,9
+2026-12-13T15:05:00.000Z,ethereum,linea,1000,Across,2.9865,0.3724,1,7
+2026-12-13T15:05:00.000Z,ethereum,optimism,1000,Across,2.9724,0.3724,1,13
+2026-12-13T15:05:00.000Z,ethereum,polygon,1000,Across,2.9776,0.3724,1,14
+2026-12-13T15:05:00.000Z,ethereum,solana,1000,Polymer (standard),3.0862,0.5862,1080,6
+2026-12-13T15:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5033,0.0033,1080,9
+2026-12-13T15:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5033,0.0033,1080,7
+2026-12-13T15:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5033,0.0033,1080,9
+2026-12-13T15:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5201,0.0036,7,6
+2026-12-13T15:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.603,0.0033,10,8
+2026-12-13T15:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5033,0.0033,1080,7
+2026-12-13T15:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5033,0.0033,1080,8
+2026-12-13T15:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5033,0.0033,1080,9
+2026-12-13T15:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5033,0.0033,1080,5
+2026-12-13T15:05:00.000Z,linea,arbitrum,1000,Across,3.0998,0.1145,1,4
+2026-12-13T15:05:00.000Z,linea,avalanche,1000,Relay,3.6347,0.1145,1,3
+2026-12-13T15:05:00.000Z,linea,base,1000,Across,3.0968,0.1145,1,5
+2026-12-13T15:05:00.000Z,linea,bsc,1000,Across,3.097,0.1145,0,4
+2026-12-13T15:05:00.000Z,linea,ethereum,1000,Across,3.2794,0.1145,7,4
+2026-12-13T15:05:00.000Z,linea,hyperevm,1000,Across,3.0954,0.1145,0,4
+2026-12-13T15:05:00.000Z,linea,optimism,1000,Across,3.0944,0.1145,1,4
+2026-12-13T15:05:00.000Z,linea,polygon,1000,Across,3.0996,0.1145,1,4
+2026-12-13T15:05:00.000Z,linea,solana,1000,Relay,3.8316,0.1145,1,2
+2026-12-13T15:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T15:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,10
+2026-12-13T15:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T15:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,6
+2026-12-13T15:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T15:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T15:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T15:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T15:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T15:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T15:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,10
+2026-12-13T15:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T15:05:00.000Z,polygon,bsc,1000,Across,2.6069,0.0044,0,5
+2026-12-13T15:05:00.000Z,polygon,ethereum,1000,Polymer,2.6066,0.0069,10,10
+2026-12-13T15:05:00.000Z,polygon,hyperevm,1000,LI.FI Intents,2.2772,0.0077,30,8
+2026-12-13T15:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T15:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T15:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,5
+2026-12-13T15:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,5
+2026-12-13T15:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T15:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T15:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9087,0.0078,23,4
+2026-12-13T15:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T15:05:00.000Z,solana,hyperevm,1000,Relay,2.7543,0.0078,2,3
+2026-12-13T15:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T15:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T15:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T16:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,11
+2026-12-13T16:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,14
+2026-12-13T16:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.529,0.0113,10,8
+2026-12-13T16:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6155,0.0158,1073,13
+2026-12-13T16:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T16:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T16:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T16:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T16:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T16:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T16:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T16:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6235,0.0189,3,7
+2026-12-13T16:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6166,0.0169,10,12
+2026-12-13T16:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5169,0.0169,1080,8
+2026-12-13T16:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5169,0.0169,1080,6
+2026-12-13T16:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5169,0.0169,1080,12
+2026-12-13T16:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5169,0.0169,1080,11
+2026-12-13T16:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5169,0.0169,1080,6
+2026-12-13T16:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T16:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,9
+2026-12-13T16:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5128,0.0034,9,7
+2026-12-13T16:05:00.000Z,base,ethereum,1000,Glacis,2.6044,0.0047,1164,10
+2026-12-13T16:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.0537,0.0034,11,7
+2026-12-13T16:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T16:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T16:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T16:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T16:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5266,0.0086,7,6
+2026-12-13T16:05:00.000Z,bsc,avalanche,1000,NEAR Intents,2.9211,0.0086,40,4
+2026-12-13T16:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5186,0.0086,8,6
+2026-12-13T16:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.8298,0.0086,23,6
+2026-12-13T16:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5196,0.0086,11,5
+2026-12-13T16:05:00.000Z,bsc,linea,1000,Across,2.6295,0.0049,1,4
+2026-12-13T16:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.3926,0.0086,7,5
+2026-12-13T16:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5226,0.0086,6,5
+2026-12-13T16:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9095,0.0086,32,3
+2026-12-13T16:05:00.000Z,ethereum,arbitrum,1000,Across,2.9732,0.3679,1,15
+2026-12-13T16:05:00.000Z,ethereum,avalanche,1000,Relay,2.9906,0.3679,1,13
+2026-12-13T16:05:00.000Z,ethereum,base,1000,Across,2.9702,0.3679,1,15
+2026-12-13T16:05:00.000Z,ethereum,bsc,1000,Across,2.9704,0.3679,2,9
+2026-12-13T16:05:00.000Z,ethereum,hyperevm,1000,Across,2.9706,0.3679,2,9
+2026-12-13T16:05:00.000Z,ethereum,linea,1000,Across,2.982,0.3679,1,7
+2026-12-13T16:05:00.000Z,ethereum,optimism,1000,Across,2.9679,0.3679,1,14
+2026-12-13T16:05:00.000Z,ethereum,polygon,1000,polygon,2.3402,0.4003,1162,15
+2026-12-13T16:05:00.000Z,ethereum,solana,1000,Polymer (standard),3.0791,0.5791,1080,6
+2026-12-13T16:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5036,0.0036,1080,9
+2026-12-13T16:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5036,0.0036,1080,7
+2026-12-13T16:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5036,0.0036,1080,9
+2026-12-13T16:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.594,0.004,7,6
+2026-12-13T16:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6033,0.0036,10,8
+2026-12-13T16:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5036,0.0036,1080,7
+2026-12-13T16:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5036,0.0036,1080,8
+2026-12-13T16:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5036,0.0036,1080,9
+2026-12-13T16:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5036,0.0036,1080,5
+2026-12-13T16:05:00.000Z,linea,arbitrum,1000,Across,3.026,0.0408,1,4
+2026-12-13T16:05:00.000Z,linea,avalanche,1000,Relay,3.561,0.0408,1,3
+2026-12-13T16:05:00.000Z,linea,base,1000,Across,3.0231,0.0408,1,4
+2026-12-13T16:05:00.000Z,linea,bsc,1000,Across,2.8232,0.1458,1,4
+2026-12-13T16:05:00.000Z,linea,ethereum,1000,Across,3.2789,0.0408,7,4
+2026-12-13T16:05:00.000Z,linea,hyperevm,1000,Across,3.023,0.0408,0,4
+2026-12-13T16:05:00.000Z,linea,optimism,1000,Across,3.0207,0.0408,1,4
+2026-12-13T16:05:00.000Z,linea,polygon,1000,Across,3.0259,0.0408,1,4
+2026-12-13T16:05:00.000Z,linea,solana,1000,Relay,3.7579,0.0408,1,2
+2026-12-13T16:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T16:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T16:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T16:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5977,0.0001,6,7
+2026-12-13T16:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T16:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T16:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T16:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T16:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T16:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T16:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,9
+2026-12-13T16:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T16:05:00.000Z,polygon,bsc,1000,Across,2.6069,0.0044,0,5
+2026-12-13T16:05:00.000Z,polygon,ethereum,1000,Polymer,2.6066,0.0069,10,11
+2026-12-13T16:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T16:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T16:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T16:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T16:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,5
+2026-12-13T16:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T16:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T16:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9078,0.0078,23,4
+2026-12-13T16:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T16:05:00.000Z,solana,hyperevm,1000,Relay,2.7558,0.0078,2,3
+2026-12-13T16:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T16:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T16:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T17:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.51,0.01,1080,12
+2026-12-13T17:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.51,0.01,1080,14
+2026-12-13T17:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.53,0.0112,10,8
+2026-12-13T17:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6153,0.0156,1073,13
+2026-12-13T17:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.51,0.01,1080,9
+2026-12-13T17:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.51,0.01,1080,7
+2026-12-13T17:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.51,0.01,1080,12
+2026-12-13T17:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.51,0.01,1080,12
+2026-12-13T17:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.51,0.01,1080,6
+2026-12-13T17:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5166,0.0166,1080,13
+2026-12-13T17:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5166,0.0166,1080,13
+2026-12-13T17:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6226,0.0186,3,7
+2026-12-13T17:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6163,0.0166,10,12
+2026-12-13T17:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5166,0.0166,1080,8
+2026-12-13T17:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5166,0.0166,1080,6
+2026-12-13T17:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5166,0.0166,1080,13
+2026-12-13T17:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5166,0.0166,1080,12
+2026-12-13T17:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5166,0.0166,1080,6
+2026-12-13T17:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T17:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T17:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5127,0.0033,9,7
+2026-12-13T17:05:00.000Z,base,ethereum,1000,Glacis,2.6044,0.0047,1164,11
+2026-12-13T17:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.4751,0.0033,11,8
+2026-12-13T17:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T17:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T17:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T17:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T17:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5255,0.0085,7,7
+2026-12-13T17:05:00.000Z,bsc,avalanche,1000,NEAR Intents,2.921,0.0085,40,5
+2026-12-13T17:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5185,0.0085,8,7
+2026-12-13T17:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.8586,0.0085,23,7
+2026-12-13T17:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5235,0.0085,11,5
+2026-12-13T17:05:00.000Z,bsc,linea,1000,Across,2.6292,0.0048,1,4
+2026-12-13T17:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5195,0.0085,7,7
+2026-12-13T17:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5225,0.0085,6,6
+2026-12-13T17:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9075,0.0085,32,3
+2026-12-13T17:05:00.000Z,ethereum,arbitrum,1000,Across,3.0608,0.4554,1,16
+2026-12-13T17:05:00.000Z,ethereum,avalanche,1000,Relay,3.0781,0.4554,1,13
+2026-12-13T17:05:00.000Z,ethereum,base,1000,Across,3.0577,0.4554,1,15
+2026-12-13T17:05:00.000Z,ethereum,bsc,1000,Across,3.0579,0.4554,2,9
+2026-12-13T17:05:00.000Z,ethereum,hyperevm,1000,Across,3.0564,0.4554,2,9
+2026-12-13T17:05:00.000Z,ethereum,linea,1000,Across,3.0694,0.4554,1,7
+2026-12-13T17:05:00.000Z,ethereum,optimism,1000,Across,3.0554,0.4554,1,13
+2026-12-13T17:05:00.000Z,ethereum,polygon,1000,Across,3.0606,0.4554,1,13
+2026-12-13T17:05:00.000Z,ethereum,solana,1000,Polymer (standard),3.2168,0.7168,1080,6
+2026-12-13T17:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5131,0.0131,1080,9
+2026-12-13T17:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5131,0.0131,1080,7
+2026-12-13T17:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5131,0.0131,1080,9
+2026-12-13T17:05:00.000Z,hyperevm,bsc,1000,Across,2.6108,0.0083,2,6
+2026-12-13T17:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6128,0.0131,10,8
+2026-12-13T17:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5131,0.0131,1080,7
+2026-12-13T17:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5131,0.0131,1080,9
+2026-12-13T17:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5131,0.0131,1080,9
+2026-12-13T17:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5131,0.0131,1080,5
+2026-12-13T17:05:00.000Z,linea,arbitrum,1000,Across,3.0435,0.0581,1,5
+2026-12-13T17:05:00.000Z,linea,avalanche,1000,Relay,3.5785,0.0581,1,4
+2026-12-13T17:05:00.000Z,linea,base,1000,Across,3.0404,0.0581,1,5
+2026-12-13T17:05:00.000Z,linea,bsc,1000,Across,2.9148,0.2071,1,4
+2026-12-13T17:05:00.000Z,linea,ethereum,1000,Across,3.3273,0.0581,7,5
+2026-12-13T17:05:00.000Z,linea,hyperevm,1000,Across,3.0396,0.0581,0,5
+2026-12-13T17:05:00.000Z,linea,optimism,1000,Across,3.038,0.0581,1,5
+2026-12-13T17:05:00.000Z,linea,polygon,1000,Across,3.0432,0.0581,1,5
+2026-12-13T17:05:00.000Z,linea,solana,1000,layerswap,3.6418,0.0914,1050,3
+2026-12-13T17:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T17:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,10
+2026-12-13T17:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T17:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5977,0.0001,6,7
+2026-12-13T17:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1065,11
+2026-12-13T17:05:00.000Z,optimism,hyperevm,1000,LI.FI Intents,2.3143,0.0001,30,8
+2026-12-13T17:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T17:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T17:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T17:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T17:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,10
+2026-12-13T17:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T17:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5788,0.0077,18,6
+2026-12-13T17:05:00.000Z,polygon,ethereum,1000,Polymer,2.6066,0.0069,10,11
+2026-12-13T17:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T17:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T17:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T17:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T17:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T17:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T17:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T17:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9187,0.0078,25,4
+2026-12-13T17:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T17:05:00.000Z,solana,hyperevm,1000,Relay,2.7555,0.0078,2,4
+2026-12-13T17:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T17:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T17:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T18:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T18:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,14
+2026-12-13T18:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5305,0.0113,10,8
+2026-12-13T18:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5864,0.0113,24,13
+2026-12-13T18:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T18:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T18:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T18:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T18:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T18:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5171,0.0171,1080,13
+2026-12-13T18:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5171,0.0171,1080,13
+2026-12-13T18:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6231,0.0192,3,7
+2026-12-13T18:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6168,0.0171,10,11
+2026-12-13T18:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5171,0.0171,1080,8
+2026-12-13T18:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5171,0.0171,1080,6
+2026-12-13T18:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5171,0.0171,1080,12
+2026-12-13T18:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5171,0.0171,1080,12
+2026-12-13T18:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5171,0.0171,1080,6
+2026-12-13T18:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T18:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T18:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5135,0.0034,9,7
+2026-12-13T18:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5756,0.0034,23,11
+2026-12-13T18:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T18:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T18:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T18:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T18:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T18:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5285,0.0086,7,7
+2026-12-13T18:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9116,0.0086,2,6
+2026-12-13T18:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5186,0.0086,8,7
+2026-12-13T18:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5924,0.0086,23,7
+2026-12-13T18:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.439,0.0086,11,6
+2026-12-13T18:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T18:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5295,0.0086,7,6
+2026-12-13T18:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5335,0.0086,6,6
+2026-12-13T18:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9075,0.0086,32,4
+2026-12-13T18:05:00.000Z,ethereum,arbitrum,1000,Across,3.0329,0.4275,1,16
+2026-12-13T18:05:00.000Z,ethereum,avalanche,1000,Relay,3.0499,0.4275,1,14
+2026-12-13T18:05:00.000Z,ethereum,base,1000,Across,3.0202,0.4179,1,15
+2026-12-13T18:05:00.000Z,ethereum,bsc,1000,Across,3.03,0.4275,2,9
+2026-12-13T18:05:00.000Z,ethereum,hyperevm,1000,Across,3.0191,0.4179,2,9
+2026-12-13T18:05:00.000Z,ethereum,linea,1000,Across,3.0416,0.4275,1,7
+2026-12-13T18:05:00.000Z,ethereum,optimism,1000,Across,3.0274,0.4275,1,13
+2026-12-13T18:05:00.000Z,ethereum,polygon,1000,Across,3.0231,0.4179,1,12
+2026-12-13T18:05:00.000Z,ethereum,solana,1000,Polymer (standard),3.173,0.673,1080,6
+2026-12-13T18:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5028,0.0028,1080,9
+2026-12-13T18:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5028,0.0028,1080,8
+2026-12-13T18:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5028,0.0028,1080,9
+2026-12-13T18:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5954,0.0031,7,6
+2026-12-13T18:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5734,0.0031,23,8
+2026-12-13T18:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5028,0.0028,1080,7
+2026-12-13T18:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5028,0.0028,1080,9
+2026-12-13T18:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5028,0.0028,1080,9
+2026-12-13T18:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5028,0.0028,1080,5
+2026-12-13T18:05:00.000Z,linea,arbitrum,1000,Across,3.0614,0.0761,1,5
+2026-12-13T18:05:00.000Z,linea,avalanche,1000,Relay,3.5965,0.0761,1,4
+2026-12-13T18:05:00.000Z,linea,base,1000,Across,3.0583,0.0761,1,5
+2026-12-13T18:05:00.000Z,linea,bsc,1000,Across,3.0586,0.0761,0,4
+2026-12-13T18:05:00.000Z,linea,ethereum,1000,Across,3.102,0.0761,7,5
+2026-12-13T18:05:00.000Z,linea,hyperevm,1000,Across,3.0572,0.0761,0,5
+2026-12-13T18:05:00.000Z,linea,optimism,1000,Across,3.056,0.0761,1,5
+2026-12-13T18:05:00.000Z,linea,polygon,1000,Across,3.0612,0.0761,1,5
+2026-12-13T18:05:00.000Z,linea,solana,1000,layerswap,3.6704,0.1198,1050,3
+2026-12-13T18:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T18:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T18:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T18:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5976,0.0001,6,6
+2026-12-13T18:05:00.000Z,optimism,ethereum,1000,LI.FI Intents,2.5919,0.0001,22,11
+2026-12-13T18:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T18:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T18:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T18:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T18:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T18:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,10
+2026-12-13T18:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T18:05:00.000Z,polygon,bsc,1000,Across,2.6069,0.0044,0,6
+2026-12-13T18:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5805,0.0077,25,11
+2026-12-13T18:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T18:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T18:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T18:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T18:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T18:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T18:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T18:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9084,0.0078,23,4
+2026-12-13T18:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T18:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-13T18:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T18:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T18:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T19:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,13
+2026-12-13T19:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,14
+2026-12-13T19:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5319,0.0112,10,8
+2026-12-13T19:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5552,0.0112,24,12
+2026-12-13T19:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T19:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T19:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T19:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,12
+2026-12-13T19:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T19:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5173,0.0173,1080,12
+2026-12-13T19:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5173,0.0173,1080,12
+2026-12-13T19:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6233,0.0193,3,6
+2026-12-13T19:05:00.000Z,avalanche,ethereum,1000,Polymer,2.617,0.0173,10,12
+2026-12-13T19:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5173,0.0173,1080,8
+2026-12-13T19:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5173,0.0173,1080,6
+2026-12-13T19:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5173,0.0173,1080,10
+2026-12-13T19:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5173,0.0173,1080,11
+2026-12-13T19:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5173,0.0173,1080,5
+2026-12-13T19:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T19:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T19:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5126,0.0034,9,7
+2026-12-13T19:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.543,0.0034,23,9
+2026-12-13T19:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.0367,0.0034,11,8
+2026-12-13T19:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T19:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T19:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,10
+2026-12-13T19:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T19:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5285,0.0086,7,6
+2026-12-13T19:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9116,0.0086,2,6
+2026-12-13T19:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5186,0.0086,8,6
+2026-12-13T19:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5924,0.0086,23,7
+2026-12-13T19:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.1533,0.0086,11,6
+2026-12-13T19:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T19:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5295,0.0086,7,5
+2026-12-13T19:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5325,0.0086,6,4
+2026-12-13T19:05:00.000Z,bsc,solana,1000,layerswap,3.2367,0.0077,23,3
+2026-12-13T19:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5535,0.0535,1080,16
+2026-12-13T19:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5535,0.0535,1080,14
+2026-12-13T19:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5535,0.0535,1080,15
+2026-12-13T19:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.5701,0.0598,29,9
+2026-12-13T19:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5535,0.0535,1080,9
+2026-12-13T19:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5535,0.0535,1080,7
+2026-12-13T19:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5535,0.0535,1080,13
+2026-12-13T19:05:00.000Z,ethereum,polygon,1000,Squid,2.5082,0.1039,990,13
+2026-12-13T19:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5535,0.0535,1080,6
+2026-12-13T19:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5039,0.0039,1080,9
+2026-12-13T19:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5039,0.0039,1080,8
+2026-12-13T19:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5039,0.0039,1080,9
+2026-12-13T19:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5965,0.0044,7,6
+2026-12-13T19:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5414,0.0044,23,8
+2026-12-13T19:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5039,0.0039,1080,7
+2026-12-13T19:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5039,0.0039,1080,9
+2026-12-13T19:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5039,0.0039,1080,9
+2026-12-13T19:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5039,0.0039,1080,5
+2026-12-13T19:05:00.000Z,linea,arbitrum,1000,Across,3.0514,0.0665,1,5
+2026-12-13T19:05:00.000Z,linea,avalanche,1000,Relay,3.5866,0.0665,1,4
+2026-12-13T19:05:00.000Z,linea,base,1000,Across,3.0487,0.0665,1,5
+2026-12-13T19:05:00.000Z,linea,bsc,1000,Across,3.049,0.0665,0,4
+2026-12-13T19:05:00.000Z,linea,ethereum,1000,Across,3.0611,0.0665,7,5
+2026-12-13T19:05:00.000Z,linea,hyperevm,1000,Across,3.0475,0.0665,0,5
+2026-12-13T19:05:00.000Z,linea,optimism,1000,Across,3.0464,0.0665,1,4
+2026-12-13T19:05:00.000Z,linea,polygon,1000,Across,3.0516,0.0665,1,4
+2026-12-13T19:05:00.000Z,linea,solana,1000,layerswap,3.4334,0.1047,25,3
+2026-12-13T19:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T19:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T19:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T19:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5975,0.0001,6,6
+2026-12-13T19:05:00.000Z,optimism,ethereum,1000,LI.FI Intents,2.5784,0.0001,22,11
+2026-12-13T19:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T19:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T19:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T19:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T19:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T19:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,10
+2026-12-13T19:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T19:05:00.000Z,polygon,bsc,1000,Across,2.6069,0.0044,0,5
+2026-12-13T19:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5647,0.0077,25,10
+2026-12-13T19:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T19:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,5
+2026-12-13T19:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T19:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,5
+2026-12-13T19:05:00.000Z,solana,arbitrum,1000,Relay,2.754,0.0078,1,4
+2026-12-13T19:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T19:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T19:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9071,0.0078,23,4
+2026-12-13T19:05:00.000Z,solana,ethereum,1000,Relay,2.6239,0.0078,3,4
+2026-12-13T19:05:00.000Z,solana,hyperevm,1000,Relay,2.7543,0.0078,2,4
+2026-12-13T19:05:00.000Z,solana,linea,1000,Relay,2.761,0.0078,1,3
+2026-12-13T19:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T19:05:00.000Z,solana,polygon,1000,layerswap,2.7497,0.0078,8,5
+2026-12-13T20:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,10
+2026-12-13T20:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,11
+2026-12-13T20:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5257,0.0113,10,7
+2026-12-13T20:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5553,0.0113,24,10
+2026-12-13T20:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T20:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T20:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,10
+2026-12-13T20:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,11
+2026-12-13T20:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T20:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5161,0.0161,1080,13
+2026-12-13T20:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5161,0.0161,1080,13
+2026-12-13T20:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.622,0.018,3,7
+2026-12-13T20:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6158,0.0161,10,12
+2026-12-13T20:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5161,0.0161,1080,8
+2026-12-13T20:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5161,0.0161,1080,6
+2026-12-13T20:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5161,0.0161,1080,13
+2026-12-13T20:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5161,0.0161,1080,12
+2026-12-13T20:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5161,0.0161,1080,6
+2026-12-13T20:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T20:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T20:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5126,0.0034,9,7
+2026-12-13T20:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.543,0.0034,23,11
+2026-12-13T20:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T20:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T20:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T20:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T20:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T20:05:00.000Z,bsc,arbitrum,1000,LI.FI Intents,2.5284,0.0085,7,7
+2026-12-13T20:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9115,0.0085,2,6
+2026-12-13T20:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5185,0.0085,8,6
+2026-12-13T20:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5803,0.0085,23,7
+2026-12-13T20:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.5284,0.0085,11,6
+2026-12-13T20:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T20:05:00.000Z,bsc,optimism,1000,LI.FI Intents,2.5284,0.0085,7,6
+2026-12-13T20:05:00.000Z,bsc,polygon,1000,LI.FI Intents,2.5324,0.0085,6,6
+2026-12-13T20:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9075,0.0085,32,4
+2026-12-13T20:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5355,0.0355,1080,16
+2026-12-13T20:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5355,0.0355,1080,14
+2026-12-13T20:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5355,0.0355,1080,15
+2026-12-13T20:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.55,0.0397,29,9
+2026-12-13T20:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5355,0.0355,1080,9
+2026-12-13T20:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5355,0.0355,1080,7
+2026-12-13T20:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5355,0.0355,1080,14
+2026-12-13T20:05:00.000Z,ethereum,polygon,1000,Squid,2.4733,0.069,990,15
+2026-12-13T20:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5355,0.0355,1080,6
+2026-12-13T20:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T20:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,8
+2026-12-13T20:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T20:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5954,0.0023,7,6
+2026-12-13T20:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5393,0.0023,23,8
+2026-12-13T20:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T20:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T20:05:00.000Z,hyperevm,polygon,1000,Across,2.3975,0.0013,1,9
+2026-12-13T20:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5021,0.0021,1080,5
+2026-12-13T20:05:00.000Z,linea,arbitrum,1000,Across,3.0189,0.034,1,5
+2026-12-13T20:05:00.000Z,linea,avalanche,1000,Relay,3.5543,0.034,1,4
+2026-12-13T20:05:00.000Z,linea,base,1000,Across,3.0162,0.034,1,5
+2026-12-13T20:05:00.000Z,linea,bsc,1000,Across,3.0165,0.034,0,4
+2026-12-13T20:05:00.000Z,linea,ethereum,1000,Across,3.037,0.034,7,5
+2026-12-13T20:05:00.000Z,linea,hyperevm,1000,Across,3.015,0.034,0,5
+2026-12-13T20:05:00.000Z,linea,optimism,1000,Across,3.0139,0.034,1,5
+2026-12-13T20:05:00.000Z,linea,polygon,1000,Across,3.0191,0.034,1,5
+2026-12-13T20:05:00.000Z,linea,solana,1000,layerswap,3.604,0.0534,1050,3
+2026-12-13T20:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T20:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T20:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T20:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5975,0.0001,6,7
+2026-12-13T20:05:00.000Z,optimism,ethereum,1000,LI.FI Intents,2.5747,0.0001,22,12
+2026-12-13T20:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T20:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T20:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T20:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-13T20:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T20:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,10
+2026-12-13T20:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T20:05:00.000Z,polygon,bsc,1000,Across,2.6069,0.0044,0,6
+2026-12-13T20:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5552,0.0077,25,11
+2026-12-13T20:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T20:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T20:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T20:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T20:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T20:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T20:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T20:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9074,0.0078,23,4
+2026-12-13T20:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T20:05:00.000Z,solana,hyperevm,1000,Relay,2.7545,0.0078,2,4
+2026-12-13T20:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T20:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T20:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T21:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5101,0.0101,1080,10
+2026-12-13T21:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5101,0.0101,1080,11
+2026-12-13T21:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5267,0.0113,10,7
+2026-12-13T21:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5435,0.0113,24,11
+2026-12-13T21:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5101,0.0101,1080,9
+2026-12-13T21:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5101,0.0101,1080,7
+2026-12-13T21:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5101,0.0101,1080,14
+2026-12-13T21:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5101,0.0101,1080,10
+2026-12-13T21:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5101,0.0101,1080,6
+2026-12-13T21:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.517,0.017,1080,12
+2026-12-13T21:05:00.000Z,avalanche,base,1000,Polymer (standard),2.517,0.017,1080,12
+2026-12-13T21:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6231,0.019,3,7
+2026-12-13T21:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6167,0.017,10,12
+2026-12-13T21:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.517,0.017,1080,8
+2026-12-13T21:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.517,0.017,1080,6
+2026-12-13T21:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.517,0.017,1080,12
+2026-12-13T21:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.517,0.017,1080,12
+2026-12-13T21:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.517,0.017,1080,6
+2026-12-13T21:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T21:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T21:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5155,0.0034,9,7
+2026-12-13T21:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5323,0.0034,23,11
+2026-12-13T21:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-13T21:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T21:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-13T21:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T21:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T21:05:00.000Z,bsc,arbitrum,1000,Across,2.6204,0.0049,1,7
+2026-12-13T21:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9116,0.0086,2,6
+2026-12-13T21:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5196,0.0086,8,7
+2026-12-13T21:05:00.000Z,bsc,ethereum,1000,Across,2.6287,0.0049,8,7
+2026-12-13T21:05:00.000Z,bsc,hyperevm,1000,Across,2.6164,0.0049,2,6
+2026-12-13T21:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T21:05:00.000Z,bsc,optimism,1000,Across,2.6153,0.0049,1,6
+2026-12-13T21:05:00.000Z,bsc,polygon,1000,Across,2.6205,0.0049,1,6
+2026-12-13T21:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9195,0.0086,34,4
+2026-12-13T21:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5375,0.0375,1080,16
+2026-12-13T21:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5375,0.0375,1080,14
+2026-12-13T21:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5375,0.0375,1080,15
+2026-12-13T21:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.5963,0.0419,29,9
+2026-12-13T21:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5375,0.0375,1080,9
+2026-12-13T21:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5375,0.0375,1080,7
+2026-12-13T21:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5375,0.0375,1080,15
+2026-12-13T21:05:00.000Z,ethereum,polygon,1000,Squid,2.4774,0.0727,990,15
+2026-12-13T21:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5375,0.0375,1080,6
+2026-12-13T21:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T21:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5025,0.0025,1080,8
+2026-12-13T21:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T21:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5784,0.0028,7,6
+2026-12-13T21:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5302,0.0028,23,8
+2026-12-13T21:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5025,0.0025,1080,7
+2026-12-13T21:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T21:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5025,0.0025,1080,9
+2026-12-13T21:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5025,0.0025,1080,5
+2026-12-13T21:05:00.000Z,linea,arbitrum,1000,Across,3.0411,0.0561,1,5
+2026-12-13T21:05:00.000Z,linea,avalanche,1000,Relay,3.5764,0.0561,1,4
+2026-12-13T21:05:00.000Z,linea,base,1000,Across,3.0383,0.0561,1,5
+2026-12-13T21:05:00.000Z,linea,bsc,1000,Across,3.0386,0.0561,0,3
+2026-12-13T21:05:00.000Z,linea,ethereum,1000,Across,3.002,0.1575,9,5
+2026-12-13T21:05:00.000Z,linea,hyperevm,1000,Across,3.0371,0.0561,0,5
+2026-12-13T21:05:00.000Z,linea,optimism,1000,Across,3.036,0.0561,1,5
+2026-12-13T21:05:00.000Z,linea,polygon,1000,Across,3.0412,0.0561,1,5
+2026-12-13T21:05:00.000Z,linea,solana,1000,layerswap,3.6392,0.0884,1050,3
+2026-12-13T21:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T21:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T21:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T21:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5744,0.0001,6,6
+2026-12-13T21:05:00.000Z,optimism,ethereum,1000,LI.FI Intents,2.5891,0.0001,22,11
+2026-12-13T21:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T21:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T21:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T21:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T21:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5069,0.0069,1080,12
+2026-12-13T21:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T21:05:00.000Z,polygon,base,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T21:05:00.000Z,polygon,bsc,1000,Across,2.6069,0.0044,0,5
+2026-12-13T21:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.5552,0.0077,25,11
+2026-12-13T21:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5069,0.0069,1080,8
+2026-12-13T21:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5069,0.0069,1080,6
+2026-12-13T21:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5069,0.0069,1080,11
+2026-12-13T21:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5069,0.0069,1080,5
+2026-12-13T21:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T21:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T21:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T21:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9187,0.0078,25,4
+2026-12-13T21:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T21:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-13T21:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T21:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T21:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T22:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T22:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T22:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5268,0.0114,10,8
+2026-12-13T22:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5435,0.0114,24,13
+2026-12-13T22:05:00.000Z,arbitrum,hyperevm,1000,LI.FI Intents,2.1024,0.0114,10,9
+2026-12-13T22:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5102,0.0102,1080,7
+2026-12-13T22:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T22:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T22:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5102,0.0102,1080,6
+2026-12-13T22:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5157,0.0157,1080,13
+2026-12-13T22:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5157,0.0157,1080,13
+2026-12-13T22:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6222,0.0176,3,7
+2026-12-13T22:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6154,0.0157,10,12
+2026-12-13T22:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5157,0.0157,1080,8
+2026-12-13T22:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5157,0.0157,1080,6
+2026-12-13T22:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5157,0.0157,1080,13
+2026-12-13T22:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5157,0.0157,1080,12
+2026-12-13T22:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5157,0.0157,1080,6
+2026-12-13T22:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,13
+2026-12-13T22:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-13T22:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5155,0.0034,9,7
+2026-12-13T22:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5291,0.0034,23,11
+2026-12-13T22:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.4901,0.0034,11,8
+2026-12-13T22:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T22:05:00.000Z,base,optimism,1000,LI.FI Intents,2.188,0.0034,10,11
+2026-12-13T22:05:00.000Z,base,polygon,1000,NEAR Intents,2.3673,0.0034,41,11
+2026-12-13T22:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-13T22:05:00.000Z,bsc,arbitrum,1000,Across,2.6204,0.0049,1,7
+2026-12-13T22:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9116,0.0086,2,6
+2026-12-13T22:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5216,0.0086,8,7
+2026-12-13T22:05:00.000Z,bsc,ethereum,1000,Across,2.6283,0.0049,8,7
+2026-12-13T22:05:00.000Z,bsc,hyperevm,1000,Across,2.6164,0.0049,2,6
+2026-12-13T22:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T22:05:00.000Z,bsc,optimism,1000,Across,2.6153,0.0049,1,6
+2026-12-13T22:05:00.000Z,bsc,polygon,1000,Across,2.6205,0.0049,1,6
+2026-12-13T22:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9096,0.0086,32,4
+2026-12-13T22:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5332,0.0332,1080,18
+2026-12-13T22:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5332,0.0332,1080,14
+2026-12-13T22:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5332,0.0332,1080,15
+2026-12-13T22:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.5804,0.0371,29,9
+2026-12-13T22:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5332,0.0332,1080,9
+2026-12-13T22:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5332,0.0332,1080,7
+2026-12-13T22:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5332,0.0332,1080,14
+2026-12-13T22:05:00.000Z,ethereum,polygon,1000,polygon,2.3676,0.0229,1162,15
+2026-12-13T22:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5332,0.0332,1080,6
+2026-12-13T22:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T22:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,8
+2026-12-13T22:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T22:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5923,0.0023,7,6
+2026-12-13T22:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5816,0.0023,23,8
+2026-12-13T22:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T22:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T22:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-13T22:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5021,0.0021,1080,5
+2026-12-13T22:05:00.000Z,linea,arbitrum,1000,Across,3.0546,0.0696,1,5
+2026-12-13T22:05:00.000Z,linea,avalanche,1000,Relay,3.5901,0.0696,1,4
+2026-12-13T22:05:00.000Z,linea,base,1000,Across,3.0518,0.0696,1,5
+2026-12-13T22:05:00.000Z,linea,bsc,1000,Across,3.0521,0.0696,0,4
+2026-12-13T22:05:00.000Z,linea,ethereum,1000,Across,3.0625,0.0696,7,5
+2026-12-13T22:05:00.000Z,linea,hyperevm,1000,Across,3.0505,0.0696,0,5
+2026-12-13T22:05:00.000Z,linea,optimism,1000,Across,3.0495,0.0696,1,5
+2026-12-13T22:05:00.000Z,linea,polygon,1000,Across,3.0547,0.0696,1,5
+2026-12-13T22:05:00.000Z,linea,solana,1000,layerswap,3.6393,0.1095,38,3
+2026-12-13T22:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T22:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T22:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T22:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5928,0.0001,6,6
+2026-12-13T22:05:00.000Z,optimism,ethereum,1000,LI.FI Intents,2.5929,0.0001,22,12
+2026-12-13T22:05:00.000Z,optimism,hyperevm,1000,LI.FI Intents,2.4545,0.0001,30,8
+2026-12-13T22:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T22:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T22:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T22:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-13T22:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5068,0.0068,1080,11
+2026-12-13T22:05:00.000Z,polygon,base,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-13T22:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5601,0.0076,17,6
+2026-12-13T22:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.554,0.0076,25,11
+2026-12-13T22:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5068,0.0068,1080,8
+2026-12-13T22:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5068,0.0068,1080,6
+2026-12-13T22:05:00.000Z,polygon,optimism,1000,Across,2.2081,0.0043,1,11
+2026-12-13T22:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5068,0.0068,1080,5
+2026-12-13T22:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T22:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T22:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T22:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9073,0.0078,23,4
+2026-12-13T22:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T22:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-13T22:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T22:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T22:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T23:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T23:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.5102,0.0102,1080,14
+2026-12-13T23:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5293,0.0114,10,8
+2026-12-13T23:05:00.000Z,arbitrum,ethereum,1000,LI.FI Intents,2.5474,0.0114,24,13
+2026-12-13T23:05:00.000Z,arbitrum,hyperevm,1000,Polymer (standard),2.5102,0.0102,1080,9
+2026-12-13T23:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.5102,0.0102,1080,7
+2026-12-13T23:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.5102,0.0102,1080,12
+2026-12-13T23:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.5102,0.0102,1080,13
+2026-12-13T23:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.5102,0.0102,1080,6
+2026-12-13T23:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T23:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T23:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.623,0.0189,3,7
+2026-12-13T23:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6166,0.0169,10,11
+2026-12-13T23:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5169,0.0169,1080,8
+2026-12-13T23:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5169,0.0169,1080,6
+2026-12-13T23:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5169,0.0169,1080,13
+2026-12-13T23:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5169,0.0169,1080,11
+2026-12-13T23:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5169,0.0169,1080,5
+2026-12-13T23:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.5031,0.0031,1080,13
+2026-12-13T23:05:00.000Z,base,avalanche,1000,Polymer (standard),2.5031,0.0031,1080,11
+2026-12-13T23:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5091,0.0034,9,7
+2026-12-13T23:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5291,0.0034,23,11
+2026-12-13T23:05:00.000Z,base,hyperevm,1000,LI.FI Intents,2.1086,0.0034,11,8
+2026-12-13T23:05:00.000Z,base,linea,1000,Polymer (standard),2.5031,0.0031,1080,6
+2026-12-13T23:05:00.000Z,base,optimism,1000,Polymer (standard),2.5031,0.0031,1080,11
+2026-12-13T23:05:00.000Z,base,polygon,1000,Polymer (standard),2.5031,0.0031,1080,11
+2026-12-13T23:05:00.000Z,base,solana,1000,Polymer (standard),2.5031,0.0031,1080,6
+2026-12-13T23:05:00.000Z,bsc,arbitrum,1000,Across,2.6204,0.0049,1,7
+2026-12-13T23:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9116,0.0086,2,6
+2026-12-13T23:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5226,0.0086,8,7
+2026-12-13T23:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5844,0.0086,23,6
+2026-12-13T23:05:00.000Z,bsc,hyperevm,1000,LI.FI Intents,2.581,0.0086,11,6
+2026-12-13T23:05:00.000Z,bsc,linea,1000,Across,2.6294,0.0049,1,4
+2026-12-13T23:05:00.000Z,bsc,optimism,1000,Across,2.6153,0.0049,1,6
+2026-12-13T23:05:00.000Z,bsc,polygon,1000,Across,2.6205,0.0049,1,5
+2026-12-13T23:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9195,0.0086,34,4
+2026-12-13T23:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5336,0.0336,1080,16
+2026-12-13T23:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5336,0.0336,1080,14
+2026-12-13T23:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5336,0.0336,1080,15
+2026-12-13T23:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.5412,0.0375,29,9
+2026-12-13T23:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5336,0.0336,1080,9
+2026-12-13T23:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5336,0.0336,1080,7
+2026-12-13T23:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5336,0.0336,1080,13
+2026-12-13T23:05:00.000Z,ethereum,polygon,1000,Squid,2.4699,0.0652,990,14
+2026-12-13T23:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5336,0.0336,1080,6
+2026-12-13T23:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.503,0.003,1080,9
+2026-12-13T23:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,8
+2026-12-13T23:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.503,0.003,1080,9
+2026-12-13T23:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.586,0.0034,7,6
+2026-12-13T23:05:00.000Z,hyperevm,ethereum,1000,LI.FI Intents,2.5827,0.0034,23,8
+2026-12-13T23:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-13T23:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.503,0.003,1080,9
+2026-12-13T23:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.503,0.003,1080,9
+2026-12-13T23:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.503,0.003,1080,5
+2026-12-13T23:05:00.000Z,linea,arbitrum,1000,Across,3.1444,0.1594,1,5
+2026-12-13T23:05:00.000Z,linea,avalanche,1000,Relay,3.6797,0.1594,1,4
+2026-12-13T23:05:00.000Z,linea,base,1000,Across,3.1416,0.1594,1,5
+2026-12-13T23:05:00.000Z,linea,bsc,1000,Across,3.1419,0.1594,0,4
+2026-12-13T23:05:00.000Z,linea,ethereum,1000,Across,3.1528,0.1594,7,5
+2026-12-13T23:05:00.000Z,linea,hyperevm,1000,Across,3.1404,0.1594,0,5
+2026-12-13T23:05:00.000Z,linea,optimism,1000,Across,3.1393,0.1594,1,5
+2026-12-13T23:05:00.000Z,linea,polygon,1000,Across,3.1445,0.1594,1,4
+2026-12-13T23:05:00.000Z,linea,solana,1000,layerswap,3.7807,0.2509,38,3
+2026-12-13T23:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-13T23:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T23:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-13T23:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5798,0.0001,6,7
+2026-12-13T23:05:00.000Z,optimism,ethereum,1000,LI.FI Intents,2.5982,0.0001,22,12
+2026-12-13T23:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-13T23:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T23:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,11
+2026-12-13T23:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-13T23:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-13T23:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5068,0.0068,1080,11
+2026-12-13T23:05:00.000Z,polygon,base,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-13T23:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5444,0.0076,17,6
+2026-12-13T23:05:00.000Z,polygon,ethereum,1000,LI.FI Intents,2.554,0.0076,25,11
+2026-12-13T23:05:00.000Z,polygon,hyperevm,1000,LI.FI Intents,2.2372,0.0076,30,8
+2026-12-13T23:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5068,0.0068,1080,6
+2026-12-13T23:05:00.000Z,polygon,optimism,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-13T23:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5068,0.0068,1080,6
+2026-12-13T23:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T23:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T23:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T23:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9082,0.0078,23,4
+2026-12-13T23:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T23:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-13T23:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-13T23:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-13T23:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
+2026-12-14T00:05:00.000Z,arbitrum,avalanche,1000,Polymer (standard),2.51,0.01,1080,10
+2026-12-14T00:05:00.000Z,arbitrum,base,1000,Polymer (standard),2.51,0.01,1080,11
+2026-12-14T00:05:00.000Z,arbitrum,bsc,1000,LI.FI Intents,2.5265,0.0112,10,7
+2026-12-14T00:05:00.000Z,arbitrum,ethereum,1000,Glacis,2.6153,0.0156,1077,13
+2026-12-14T00:05:00.000Z,arbitrum,hyperevm,1000,LI.FI Intents,2.1376,0.0112,10,9
+2026-12-14T00:05:00.000Z,arbitrum,linea,1000,Polymer (standard),2.51,0.01,1080,7
+2026-12-14T00:05:00.000Z,arbitrum,optimism,1000,Polymer (standard),2.51,0.01,1080,14
+2026-12-14T00:05:00.000Z,arbitrum,polygon,1000,Polymer (standard),2.51,0.01,1080,11
+2026-12-14T00:05:00.000Z,arbitrum,solana,1000,Polymer (standard),2.51,0.01,1080,6
+2026-12-14T00:05:00.000Z,avalanche,arbitrum,1000,Polymer (standard),2.5156,0.0156,1080,13
+2026-12-14T00:05:00.000Z,avalanche,base,1000,Polymer (standard),2.5156,0.0156,1080,13
+2026-12-14T00:05:00.000Z,avalanche,bsc,1000,LI.FI Intents,2.6214,0.0174,3,7
+2026-12-14T00:05:00.000Z,avalanche,ethereum,1000,Polymer,2.6153,0.0156,10,12
+2026-12-14T00:05:00.000Z,avalanche,hyperevm,1000,Polymer (standard),2.5156,0.0156,1080,8
+2026-12-14T00:05:00.000Z,avalanche,linea,1000,Polymer (standard),2.5156,0.0156,1080,6
+2026-12-14T00:05:00.000Z,avalanche,optimism,1000,Polymer (standard),2.5156,0.0156,1080,12
+2026-12-14T00:05:00.000Z,avalanche,polygon,1000,Polymer (standard),2.5156,0.0156,1080,12
+2026-12-14T00:05:00.000Z,avalanche,solana,1000,Polymer (standard),2.5156,0.0156,1080,6
+2026-12-14T00:05:00.000Z,base,arbitrum,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-14T00:05:00.000Z,base,avalanche,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-14T00:05:00.000Z,base,bsc,1000,LI.FI Intents,2.5089,0.0033,9,7
+2026-12-14T00:05:00.000Z,base,ethereum,1000,LI.FI Intents,2.5827,0.0033,23,11
+2026-12-14T00:05:00.000Z,base,hyperevm,1000,Polymer (standard),2.503,0.003,1080,8
+2026-12-14T00:05:00.000Z,base,linea,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-14T00:05:00.000Z,base,optimism,1000,Polymer (standard),2.503,0.003,1080,12
+2026-12-14T00:05:00.000Z,base,polygon,1000,Polymer (standard),2.503,0.003,1080,11
+2026-12-14T00:05:00.000Z,base,solana,1000,Polymer (standard),2.503,0.003,1080,6
+2026-12-14T00:05:00.000Z,bsc,arbitrum,1000,Across,2.6202,0.0048,1,7
+2026-12-14T00:05:00.000Z,bsc,avalanche,1000,LI.FI Intents,2.9115,0.0085,2,6
+2026-12-14T00:05:00.000Z,bsc,base,1000,LI.FI Intents,2.5225,0.0085,8,7
+2026-12-14T00:05:00.000Z,bsc,ethereum,1000,LI.FI Intents,2.5853,0.0085,23,7
+2026-12-14T00:05:00.000Z,bsc,hyperevm,1000,Across,2.6166,0.0048,2,6
+2026-12-14T00:05:00.000Z,bsc,linea,1000,Across,2.6293,0.0048,1,4
+2026-12-14T00:05:00.000Z,bsc,optimism,1000,Across,2.6152,0.0048,1,7
+2026-12-14T00:05:00.000Z,bsc,polygon,1000,Across,2.6204,0.0048,1,6
+2026-12-14T00:05:00.000Z,bsc,solana,1000,NEAR Intents,2.9194,0.0085,34,4
+2026-12-14T00:05:00.000Z,ethereum,arbitrum,1000,Polymer (standard),2.5597,0.0597,1080,16
+2026-12-14T00:05:00.000Z,ethereum,avalanche,1000,Polymer (standard),2.5597,0.0597,1080,14
+2026-12-14T00:05:00.000Z,ethereum,base,1000,Polymer (standard),2.5597,0.0597,1080,15
+2026-12-14T00:05:00.000Z,ethereum,bsc,1000,LI.FI Intents,2.6292,0.0667,29,9
+2026-12-14T00:05:00.000Z,ethereum,hyperevm,1000,Polymer (standard),2.5597,0.0597,1080,9
+2026-12-14T00:05:00.000Z,ethereum,linea,1000,Polymer (standard),2.5597,0.0597,1080,7
+2026-12-14T00:05:00.000Z,ethereum,optimism,1000,Polymer (standard),2.5597,0.0597,1080,15
+2026-12-14T00:05:00.000Z,ethereum,polygon,1000,Squid,2.5206,0.1159,990,15
+2026-12-14T00:05:00.000Z,ethereum,solana,1000,Polymer (standard),2.5597,0.0597,1080,6
+2026-12-14T00:05:00.000Z,hyperevm,arbitrum,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-14T00:05:00.000Z,hyperevm,avalanche,1000,Polymer (standard),2.5021,0.0021,1080,8
+2026-12-14T00:05:00.000Z,hyperevm,base,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-14T00:05:00.000Z,hyperevm,bsc,1000,LI.FI Intents,2.5847,0.0023,7,6
+2026-12-14T00:05:00.000Z,hyperevm,ethereum,1000,Polymer,2.6018,0.0021,10,8
+2026-12-14T00:05:00.000Z,hyperevm,linea,1000,Polymer (standard),2.5021,0.0021,1080,7
+2026-12-14T00:05:00.000Z,hyperevm,optimism,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-14T00:05:00.000Z,hyperevm,polygon,1000,Polymer (standard),2.5021,0.0021,1080,9
+2026-12-14T00:05:00.000Z,hyperevm,solana,1000,Polymer (standard),2.5021,0.0021,1080,5
+2026-12-14T00:05:00.000Z,linea,arbitrum,1000,Across,3.0072,0.0223,1,5
+2026-12-14T00:05:00.000Z,linea,avalanche,1000,Relay,3.5426,0.0223,1,4
+2026-12-14T00:05:00.000Z,linea,base,1000,Across,3.0045,0.0223,1,5
+2026-12-14T00:05:00.000Z,linea,bsc,1000,Across,3.0048,0.0223,0,4
+2026-12-14T00:05:00.000Z,linea,ethereum,1000,Across,3.0199,0.0223,7,5
+2026-12-14T00:05:00.000Z,linea,hyperevm,1000,Across,3.0036,0.0223,0,5
+2026-12-14T00:05:00.000Z,linea,optimism,1000,Across,3.0022,0.0223,1,5
+2026-12-14T00:05:00.000Z,linea,polygon,1000,Across,3.0074,0.0223,1,5
+2026-12-14T00:05:00.000Z,linea,solana,1000,layerswap,3.3637,0.0351,25,3
+2026-12-14T00:05:00.000Z,optimism,arbitrum,1000,Polymer (standard),2.5001,0.0001,1080,13
+2026-12-14T00:05:00.000Z,optimism,avalanche,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-14T00:05:00.000Z,optimism,base,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-14T00:05:00.000Z,optimism,bsc,1000,LI.FI Intents,2.5975,0.0001,6,7
+2026-12-14T00:05:00.000Z,optimism,ethereum,1000,Glacis,2.5998,0.0001,1072,12
+2026-12-14T00:05:00.000Z,optimism,hyperevm,1000,Polymer (standard),2.5001,0.0001,1080,8
+2026-12-14T00:05:00.000Z,optimism,linea,1000,Polymer (standard),2.5001,0.0001,1080,6
+2026-12-14T00:05:00.000Z,optimism,polygon,1000,Polymer (standard),2.5001,0.0001,1080,12
+2026-12-14T00:05:00.000Z,optimism,solana,1000,Polymer (standard),2.5001,0.0001,1080,5
+2026-12-14T00:05:00.000Z,polygon,arbitrum,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-14T00:05:00.000Z,polygon,avalanche,1000,Polymer (standard),2.5068,0.0068,1080,11
+2026-12-14T00:05:00.000Z,polygon,base,1000,Polymer (standard),2.5068,0.0068,1080,12
+2026-12-14T00:05:00.000Z,polygon,bsc,1000,LI.FI Intents,2.5466,0.0076,17,6
+2026-12-14T00:05:00.000Z,polygon,ethereum,1000,Polymer,2.6065,0.0068,10,11
+2026-12-14T00:05:00.000Z,polygon,hyperevm,1000,Polymer (standard),2.5068,0.0068,1080,8
+2026-12-14T00:05:00.000Z,polygon,linea,1000,Polymer (standard),2.5068,0.0068,1080,6
+2026-12-14T00:05:00.000Z,polygon,optimism,1000,Across,2.4663,0.0043,1,12
+2026-12-14T00:05:00.000Z,polygon,solana,1000,Polymer (standard),2.5068,0.0068,1080,6
+2026-12-14T00:05:00.000Z,solana,arbitrum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-14T00:05:00.000Z,solana,avalanche,1000,Glacis,2.6075,0.0078,20,6
+2026-12-14T00:05:00.000Z,solana,base,1000,Glacis,2.6075,0.0078,20,6
+2026-12-14T00:05:00.000Z,solana,bsc,1000,NEAR Intents,2.9187,0.0078,25,4
+2026-12-14T00:05:00.000Z,solana,ethereum,1000,Glacis,2.6075,0.0078,20,6
+2026-12-14T00:05:00.000Z,solana,hyperevm,1000,Relay,2.7542,0.0078,2,4
+2026-12-14T00:05:00.000Z,solana,linea,1000,Glacis,2.6075,0.0078,20,4
+2026-12-14T00:05:00.000Z,solana,optimism,1000,Glacis,2.6075,0.0078,20,6
+2026-12-14T00:05:00.000Z,solana,polygon,1000,Glacis,2.6075,0.0078,20,6
